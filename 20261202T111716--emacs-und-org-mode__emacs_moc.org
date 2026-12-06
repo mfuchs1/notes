@@ -1,0 +1,23 @@
+#+title:      Emacs und Org-Mode
+#+date:       [2026-12-02 Mi 11:17]
+#+filetags:   :emacs:moc:
+#+identifier: 20261202T111716
+
+* Leitfragen & Überblick
+- Worum geht es in diesem Themenfeld?
+- Was sind die wichtigsten Kernkonzepte?
+
+* Eigene Zettel & Konzepte
+#+BEGIN: denote-links :regexp "_emacs" :exclude-regexp "_\\(biblio\\|journal\\|moc\\)" :sort-by-component title :reverse-sort nil :id-only nil
+#+END:
+
+* Literatur & Quellen zum Thema
+#+BEGIN: denote-links :regexp "_emacs.*_biblio\\|_biblio.*_emacs" :sort-by-component title :reverse-sort nil :id-only nil
+#+END:
+
+* Rückverweise (Backlinks auf diese MOC)
+#+BEGIN: denote-backlinks :sort-by-component title :reverse-sort nil :id-only nil :this-heading-only nil
+#+END:
+
+* Offene Gedanken & Nächste Schritte
+- [ ] Welcher Teilbereich fehlt noch?

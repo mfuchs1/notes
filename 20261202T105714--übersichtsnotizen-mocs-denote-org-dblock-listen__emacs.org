@@ -1,0 +1,70 @@
+#+title:      Übersichtsnotizen (MOCs) denote-org-dblock-Listen
+#+date:       [2026-12-02 Mi 10:57]
+#+filetags:   :emacs:
+#+identifier: 20261202T105714
+
+Übersichtsnotizen (Maps of Content / MOCs) lösen das größte Problem eines wachsenden Zettelkastens: Du behältst den Überblick über große Themenfelder, ohne Notizen in starre Ordner pressen oder Linklisten mühsam von Hand pflegen zu müssen.
+In Denote übernimmt das das eingebaute Modul denote-org-dblock (ab Denote 3.x / 4.x direkt enthalten).
+
+1. Wie eine Übersichtsnotiz (MOC) aufgebaut ist
+
+Eine MOC ist eine ganz normale Denote-Notiz – meist mit einem einheitlichen Keyword wie _moc (oder _index / _uebersicht), damit du alle deine Übersichtskarten jederzeit sofort wiederfindest:
+• Dateiname: 20261202T110000--emacs-und-org-mode__emacs_moc.org
+• Inhalt: Oben schreibst du deine eigene Gliederung, offene Fragen und Kommentare zum Thema. Darunter (oder unter passenden Zwischenüberschriften) setzt du Dynamic Blocks, die sich auf Knopfdruck selbst befüllen.
+
+2. Die wichtigsten denote-org-dblock-Befehle
+
+
+A) Alle Notizen zu einem Thema/Tag automatisch auflisten (denote-links)
+
+Gehe an die gewünschte Stelle in deiner MOC und rufe M-x denote-org-dblock-insert-links auf. Denote fragt dich nach einem Suchmuster (z. B. _emacs für alle Notizen mit dem Keyword emacs).
+Emacs fügt daraufhin diesen Block ein:
+org
+#+BEGIN: denote-links :regexp "_emacs" :sort-by-component title :reverse-sort nil :id-only nil
+- [[denote:20261115T091200][Emacs 31 user-lisp Verzeichnis]]
+- [[denote:20261120T143000][Org-Capture mit KDE Popup-Frame]]
+- [[denote:20261201T164500][Zettelkasten Workflow mit Denote]]
+#+END:
+Verwende Code mit Vorsicht.
+• Aktualisieren: Sobald du nächste Woche drei neue _emacs-Notizen geschrieben hast, setzt du in deiner MOC den Cursor auf die Zeile #+BEGIN: denote-links ... und drückst C-c C-c – die Liste aktualisiert sich sofort.
+• Mehrere Blöcke in einer MOC: Du kannst unter verschiedenen Überschriften unterschiedliche Filter kombinieren, z. B.:
+	• * Literatur zum Thema → :regexp "_emacs.*_biblio" (findet alle Emacs-Bücher)
+	• * Eigene Konzepte → :regexp "_emacs" ohne _biblio (über :exclude-regexp "_biblio")
+
+B) Alle Rückverweise (Backlinks) sammeln (denote-backlinks)
+
+Mit M-x denote-org-dblock-insert-backlinks fügt Denote einen Block ein, der alle Notizen auflistet, die auf die aktuelle Notiz verlinken:
+org
+#+BEGIN: denote-backlinks :sort-by-component nil :reverse-sort nil :id-only nil :this-heading-only nil
+...
+#+END:
+Verwende Code mit Vorsicht.
+Das ist extrem nützlich, wenn du von unten nach oben arbeitest: Immer wenn du einen neuen Zettel schreibst und darin [[denote:...][Emacs MOC]] verlinkst, taucht er beim nächsten C-c C-c automatisch in der Backlinks-Liste der MOC auf.
+
+C) Komplette Dateien oder Auszüge einbetten (denote-files)
+
+Mit M-x denote-org-dblock-insert-files kannst du nicht nur Links, sondern den gesamten Inhalt (oder nur bestimmte Abschnitte) aller passenden Notizen in eine einzige Sammel-Notiz einbinden – ideal, wenn du aus mehreren Zetteln einen längeren Text oder ein Handout zusammenstellen willst.
+
+3. Nützliche Parameter für deine Dynamic Blocks
+
+Du kannst die Kopfzeile jedes #+BEGIN:-Blocks jederzeit direkt bearbeiten, um die Liste exakt nach deinen Wünschen zu sortieren oder zu filtern:
+
+| Parameter          | Beispieltext          | Wirkung                                |
+|--------------------+-----------------------+----------------------------------------|
+| :regexp            | "_philosophie"        | Sucht nach Dateinamen                  |
+|                    |                       | (ideal für _keyword oder Titelwörter)  |
+| :exclude-regexp    | "_journal"            | Schließt bestimmte Tags                |
+|                    |                       | (z. B. Tagesnotizen) aus der Liste aus |
+| :sort-by-component | title oder identifier | Sortiert alphabetisch nach Titel       |
+|                    |                       | oder chronologisch nach Datum          |
+| :reverse-sort      | t                     | Kehrt die Reihenfolge um               |
+|                    |                       | (neueste Notizen zuerst)               |
+| :id-only           | t                     | Zeigt nur den kompakten [[denote:...]]-    |
+|                    |                       | Link ohne langen Titel                 |
+
+
+4. Alle Blöcke einer MOC auf einen Schlag aktualisieren
+
+Wenn eine große Übersichtsnotiz 4 oder 5 verschiedene Dynamic Blocks hat, musst du nicht jeden einzelnen mit C-c C-c anspringen:
+• M-x org-update-all-dblocks (oder C-c C-x C-u) aktualisiert alle Dynamic Blocks in der gesamten Datei gleichzeitig.
+Möchtest du, dass ich dir ein fertiges Template für eine Übersichtsnotiz (_moc) zeige, das Literatur (_biblio), eigene Zettel und Backlinks automatisch trennt?

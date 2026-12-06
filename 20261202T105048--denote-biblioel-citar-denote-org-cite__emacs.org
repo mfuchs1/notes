@@ -1,0 +1,61 @@
+#+title:      denote-biblio.el + citar-denote + org-cite
+#+date:       [2026-12-02 Mi 10:50]
+#+filetags:   :emacs:
+#+identifier: 20261202T105048
+
+Dein aktuelles Setup (denote-biblio.el + citar-denote + org-cite) lässt sich zu einem geschlossenen, zukunftssicheren Literatur-Kreislauf verbinden, bei dem jede Quelle aus einer einzigen Denote-Notiz besteht – statt einer manuell gepflegten, riesigen .bib-Datei.
+Hier ist der konkrete Workflow Schritt für Schritt, genau zugeschnitten auf deine Dateien:
+
+Der Kreislauf im Überblick
+
+1. Quelle erfassen (denote-biblio): Du legst pro Buch/Artikel eine Denote-Notiz mit dem Tag _biblio an, die den sauberen BibTeX-Block enthält.
+2. Zentrale .bib generieren (namilus-refresh-bibliography): Dein Skript sammelt alle _biblio-Notizen ein und baut automatisch deine Literatur.bib.
+3. PDFs verknüpfen (denote + citar): Das zugehörige PDF erhält denselben Denote-Zeitstempel oder wird über das file = {...}-Feld im BibTeX-Block direkt an citar gebunden.
+4. Lesen, Exzerpieren & Zitieren (citar-denote + org-cite): Du öffnest das PDF über citar, schreibst Exzerpte direkt in die Denote-Notiz und zitierst in anderen Notizen mit ``.
+
+Schritt 1: Neue Quelle + PDF sauber anlegen
+
+Wenn du ein neues Buch oder Paper auf dem Rechner hast:
+1. BibTeX-Notiz erstellen:
+Starte org-capture und wähle dein Template B (Bibliography (with Denote) BibTeX).
+	• Gib einen klaren Titel ein (z. B. Habermas Strukturwandel der Oeffentlichkeit) und füge das Keyword biblio hinzu (falls dein Template es nicht automatisch setzt, stelle sicher, dass _biblio im Dateinamen steht – danach sucht namilus-refresh-bibliography).
+	• Füge den BibTeX-Eintrag ein (z. B. kopiert von Google Scholar, Crossref oder per doi-insert-bibtex).
+2. PDF nach Denote-Schema benennen:
+Benenne das PDF in Dired (oder über denote-rename-file) so um, dass es denselben Identifier oder denselben Titel/Autor wie deine BibTeX-Notiz hat, z. B.:
+20261202T104500--habermas-strukturwandel-der-oeffentlichkeit__biblio_pdf.pdf
+	• Pro-Tipp für citar: Wenn du in deinem BibTeX-Block innerhalb der Denote-Notiz die Zeile
+file = {/home/matthias/Documents/notes/references/20261202T104500--habermas...pdf},
+ergänzt (oder deinen PDF-Ordner in citar-library-paths hinterlegst und das PDF nach dem citekey benennst, z. B. habermas1962.pdf), öffnet citar das PDF mit einem einzigen Tastendruck!
+
+Schritt 2: Literatur.bib aktuell halten
+
+Sobald du eine oder mehrere neue _biblio-Notizen angelegt hast:
+• Rufe M-x namilus-refresh-bibliography auf.
+• Dein Skript aus denote-biblio.el durchsucht deinen Zettelkasten nach allen _biblio-Dateien, extrahiert die #+begin_src bibtex-Blöcke und überschreibt /home/matthias/Documents/notes/references/Literatur.bib frisch.
+• Da org-cite-global-bibliography und citar-bibliography auf genau diese Datei zeigen, stehen alle neuen Quellen sofort überall zur Verfügung.
+
+Schritt 3: Lesen & Notizen machen (citar-denote)
+
+Sobald die Quelle in der Literatur.bib steht, steuerst du alles über M-x citar-open (empfohlen auf ein Kürzel wie C-c n c legen):
+1. Tippe Autor oder Titel ein und wähle die Quelle aus.
+2. citar zeigt dir jetzt ein Auswahlmenü mit allen verknüpften Ressourcen:
+	• PDF öffnen: Wähle das PDF aus (öffnet sich in Emacs mit pdf-tools oder in deinem externen Reader).
+	• Notiz öffnen / anlegen: Wähle deine Denote-Notiz aus (oder lasse citar-denote eine neue anlegen, falls noch keine verknüpft ist).
+3. Warum das so stark ist: Deine BibTeX-Quelle und deine Lese-Exzerpte leben in derselben Denote-Notiz! Oben steht der BibTeX-Block (#+begin_src bibtex), darunter schreibst du deine Zusammenfassung, Zitate mit Seitenzahlen und eigene Gedanken.
+(Wichtig: Damit citar-denote deine von denote-biblio erstellten Notizen automatisch als verknüpfte Notizen erkennt, braucht die Notiz im Frontmatter die Zeile #+reference: citekey – genau derselbe Key wie im BibTeX-Eintrag @book{citekey, ...}.)
+
+Schritt 4: In anderen Zetteln zitieren (org-cite)
+
+Wenn du in einer beliebigen anderen Denote-Notiz einen Gedanken aus dem Buch zitieren willst:
+• Drücke C-c C-x @ (org-cite-insert), tippe den Autor ein und wähle die Quelle (plus optional Seitenzahl, z. B. S. 42).
+• Emacs fügt `` ein.
+• Wenn du später mit dem Cursor auf `` stehst und C-c C-o (`org-open-at-point`) drückst, öffnet `citar` sofort das Menü zum PDF oder zur Literatur-Notiz.
+
+Zwei kleine Verbesserungen für dein denote-biblio-Template
+
+Damit citar-denote deine mit Template "B" erstellten Notizen sofort automatisch erkennt, ohne dass du #+reference: von Hand nachtragen musst, kannst du in denote-biblio.el dein Capture-Template minimal erweitern:
+• Achte darauf, dass beim Anlegen der Notiz das Keyword biblio vergeben wird (damit namilus-refresh-bibliography die Datei findet).
+• Ergänze im Frontmatter der Vorlage #+reference: %^{Citekey} (und nutze denselben Prompt im BibTeX-Header @%^{Typ|article|book|incollection}{%\\1,), dann sind BibTeX-Key und citar-denote-Verknüpfung in einem einzigen Schritt synchron!
+Möchtest du, dass ich dir:
+• Dein namilus-denote-org-capture-biblio-Template in denote-biblio.el so anpasse, dass Citekey, #+reference: und _biblio-Tag automatisch synchron angelegt werden
+• Oder zeigen, wie du citar und pdf-tools (inkl. org-noter) in deiner init.el für PDF-Annotationen verknüpfst?

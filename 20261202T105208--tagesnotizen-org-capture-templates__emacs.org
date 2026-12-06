@@ -1,0 +1,70 @@
+#+title:      Tagesnotizen & org-capture-Templates
+#+date:       [2026-12-02 Mi 10:52]
+#+filetags:   :emacs:
+#+identifier: 20261202T105208
+
+Dein Setup in der init.el hat bereits alles vorbereitet: prot-window-popup-org-capture, denote-journal und dein bestehendes denote-Capture. Mit nur wenigen Ergänzungen machst du daraus ein blitzschnelles System, mit dem du von überall in KDE Plasma (per globalem Tastenkürzel) Gedanken in deine Tagesnotiz schießen kannst.
+
+1. Wie dein Popup-Frame-Setup zusammenspielt
+
+In deiner init.el steckt bereits die Funktion prot-window-popup-org-capture. Wenn du in KDE Plasma unter Systemeinstellungen → Kurzbefehle → Benutzerdefinierte Kurzbefehle einen Shortcut (z. B. Meta+N oder Super+C) mit diesem Befehl anlegst:
+bash
+emacsclient -e '(prot-window-popup-org-capture)'
+Verwende Code mit Vorsicht.
+passiert Folgendes:
+1. KDE öffnet ein schmales, zentriertes Emacs-Popup-Fenster (prot-window-popup-frame), egal in welchem Programm (Browser, PDF-Reader, Terminal) du gerade arbeitest.
+2. Es erscheint direkt das org-capture-Auswahlmenü.
+3. Sobald du deinen Gedanken mit C-c C-c speicherst (oder mit C-c C-k abbrichst), schließt sich das Popup-Fenster automatisch und du landest wieder exakt in deinem vorherigen KDE-Fenster.
+(Wichtig: Damit das funktioniert, muss der Emacs-Server laufen – stelle sicher, dass (server-start) in deiner init.el aktiv ist oder du Emacs als Daemon startest.)
+
+2. Die besten org-capture-Templates für Tagesnotizen & Zettelkasten
+
+Du kannst in deine org-capture-templates in der init.el drei Spezial-Templates für deinen Alltag aufnehmen:
+
+A) Schneller Gedanke in die heutige Tagesnotiz (denote-journal)
+
+Existiert die heutige Tagesnotiz noch nicht, legt denote-journal sie automatisch mit Datumstitel und _journal-Tag an. Existiert sie schon, hängt org-capture den Eintrag einfach mit Uhrzeit-Stempel unten an:
+elisp
+("j" "Journal / Tagesnotiz (Eintrag)" entry
+ (file denote-journal-path-to-new-or-existing-entry)
+ "* %<%H:%M> %?\n"
+ :kill-buffer t
+ :empty-lines 1)
+Verwende Code mit Vorsicht.
+
+B) Aufgabe (TODO) direkt in die Tagesnotiz werfen
+
+Ideal, wenn dir mitten in der Arbeit etwas einfällt, das du heute oder diese Woche erledigen musst, ohne deine aktuelle Konzentration zu verlieren:
+elisp
+("t" "TODO in Tagesnotiz" entry
+ (file denote-journal-path-to-new-or-existing-entry)
+ "* TODO %?\nSCHEDULED: %t\n"
+ :immediate-finish nil
+ :kill-buffer t)
+Verwende Code mit Vorsicht.
+
+C) Eigenständiger neuer Zettel im Zettelkasten (denote)
+
+Für Gedanken, die sofort ein eigener permanenter Zettel werden sollen (mit Titel- und Keyword-Abfrage von Denote):
+elisp
+("n" "Neuer Denote-Zettel" plain
+ (file denote-last-path)
+ #'denote-org-capture
+ :no-save t
+ :immediate-finish nil
+ :kill-buffer t
+ :jump-to-captured nil)
+Verwende Code mit Vorsicht.
+
+3. Ein typischer Tagesablauf mit diesem Setup
+
+• Morgens (Tagesstart): Du drückst dein Kürzel für M-x denote-journal-new-or-existing-entry. Deine heutige Datei (z. B. 20261202T083000--mittwoch-2-dezember-2026__journal.org) öffnet sich. Du schreibst dir 2–3 Schwerpunkte für den Tag auf.
+• Tagsüber (Unterbrechungsfrei arbeiten): Du liest einen Artikel im Browser oder ein PDF und hast eine Idee. Du drückst deinen KDE-Shortcut → das Emacs-Popup öffnet sich → du drückst j → tippst zwei Sätze → C-c C-c. Das Fenster verschwindet in 0,1 Sekunden, der Gedanke liegt sicher mit Uhrzeit in der Tagesnotiz.
+• Abends (Wochen-/Tagesrückblick): Du öffnest deine Tagesnotiz, gehst die kurzen j-Einträge des Tages durch und machst aus den wirklich guten Gedanken per M-x denote-org-extract-subtree mit einem Tastendruck einen eigenständigen Zettel im Zettelkasten!
+
+Kleiner Check für deine init.el
+
+Damit denote-journal-path-to-new-or-existing-entry im Capture-Menü auch dann gefunden wird, wenn denote-journal noch nicht geladen wurde, sollte denote-journal per use-package eingebunden sein (oder :commands (denote-journal-new-or-existing-entry denote-journal-path-to-new-or-existing-entry) gesetzt haben).
+Möchtest du, dass wir kurz prüfen:
+• Ob denote-journal und (server-start) in deiner init.el schon passend für das KDE-Popup konfiguriert sind
+• Oder wie du mit denote-org-extract-subtree Abschnitte aus deinen Tagesnotizen sauber in eigene Zettel auslagerst?

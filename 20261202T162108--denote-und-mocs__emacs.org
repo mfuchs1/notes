@@ -1,0 +1,44 @@
+#+title:      Denote und MOCs
+#+date:       [2026-12-02 Mi 16:21]
+#+filetags:   :emacs:
+#+identifier: 20261202T162108
+
+
+So nutzt du die neuen Funktionen im Alltag
+
+• C-c n m (ohne C-u): Öffnet sofort das Auswahlmenü der MOCs aus deinem aktuellen Silo (wenn du gerade in einer Unterrichtsdatei bist, zeigt es also direkt deine Klassen-MOCs; im Haupt-Zettelkasten deine Themen-MOCs).
+• C-u C-c n m (mit C-u): Fragt dich zuerst, welches Silo (notes/, notes-unterricht/ oder notes-bibelpodcast/) du öffnen möchtest, und zeigt dir dann gezielt die MOCs aus diesem Silo.
+• org-capture → m: Schlägt dir beim Anlegen einer neuen MOC direkt das aktuelle Silo als Standard vor (einfach Enter drücken) oder lässt dich ein anderes Silo wählen – und zeigt dir danach auch nur die Keywords aus genau diesem Silo an!
+
+
+2. Wie verbindest du org-capture für den Unterricht (u) mit den MOCs (m)?
+
+Deine beiden Dateien (denote-unterricht.el und denote-moc.el) greifen bereits vollautomatisch über die Keywords (Tags) ineinander – ohne dass du zwischen den Dateien etwas extra verknüpfen musst.
+
+So läuft die Verbindung Schritt für Schritt ab:
+
+1. Stunde anlegen (org-capture → u):
+	• Du wählst als Klasse z. B. 1a und als Thema Gleichnis vom verlorenen Sohn.
+	• denote-unterricht.el speichert die Datei im Unterrichts-Silo (/home/matthias/Documents/notes-unterricht/) mit den Keywords _1a_religion_unterricht.
+	• (Tipp: Wenn du zusätzlich ein theologisches Thema wie gleichnisse ergänzen willst, kannst du es einfach oben im Frontmatter unter #+filetags: :1a:religion:unterricht:gleichnisse: dazuschreiben und mit M-x denote-rename-file-using-front-matter übernehmen.)
+2. Klassen-MOC einmalig anlegen (org-capture → m):
+	• Starte org-capture → m.
+	• Silo wählen: Wähle /home/matthias/Documents/notes-unterricht/.
+	• MOC Themen-Keyword: Wähle 1a.
+	• MOC Titel: Gib z. B. Klasse 1a – Religion ein und speichere mit C-c C-c.
+3. Automatische Sammlung:
+	• Deine MOC im Unterrichts-Silo enthält jetzt den Dynamic Block :regexp "_1a" :exclude-regexp "_\\(biblio\\|journal\\|moc\\)".
+	• Da deine Unterrichtsstunde aus Schritt 1 das Keyword _1a hat (und kein _moc), taucht sie sofort automatisch unter * Eigene Zettel & Konzepte in der MOC auf!
+	• Im Alltag: Immer wenn du später C-c n m drückst (oder C-u C-c n m für die Silo-Auswahl), öffnest du Klasse 1a – Religion, drückst C-c C-x C-u (org-update-all-dblocks), und alle neu hinzugekommenen Stunden der 1a sortieren sich selbstständig in die Liste ein.
+
+Optionaler Komfort-Boost: MOC beim Öffnen automatisch aktualisieren
+
+Damit du in deiner Klassen-MOC nicht jedes Mal C-c C-x C-u drücken musst, um neue Unterrichtsstunden zu sehen, kannst du in denote-moc.el die Funktion namilus-denote-open-moc um diese zwei Zeilen erweitern:
+elisp
+      (let* ((selection (completing-read "MOC öffnen: " choices nil t))
+             (target (cdr (assoc selection choices))))
+        (find-file target)
+        (org-update-all-dblocks)
+        (save-buffer))
+Verwende Code mit Vorsicht.
+Dann ist jede MOC, die du über C-c n m öffnest, sofort beim Öffnen auf dem aktuellsten Stand und listet alle neuen Unterrichtseinheiten der Klasse automatisch auf.

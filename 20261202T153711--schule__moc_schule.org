@@ -1,0 +1,89 @@
+#+title:      Schule
+#+date:       [2026-12-02 Mi 15:37]
+#+filetags:   :moc:schule:
+#+identifier: 20261202T153711
+
+* Leitfragen & Überblick
+- Worum geht es in diesem Themenfeld?
+- Was sind die wichtigsten Kernkonzepte?
+
+* Eigene Zettel & Konzepte
+#+BEGIN: denote-links :regexp "_schule" :exclude-regexp "_\\(biblio\\|journal\\|moc\\)" :sort-by-component title :reverse-sort nil :id-only nil
+- [[denote:20250512T085255][Abschlussgottesdienst 4. Klassen]]
+- [[denote:20251105T085727][Allerheiligen Allerseelen]]
+- [[denote:20260223T094328][Aschermittwoch Fastenzeit]]
+- [[denote:20251123T161110][Aufzeichnungen]]
+- [[denote:20260915T085237][Das Gewissen]]
+- [[denote:20251024T085316][Endlich angekommen]]
+- [[denote:20250618T103355][Eröffnungsgottesdienst]]
+- [[denote:20240909T103445][Eröffnungskonferenz]]
+- [[denote:20260914T110848][Eröffnungskonferenz Mattsee]]
+- [[denote:20260213T111413][Fastenzeit Themen]]
+- [[denote:20230421T084643][Gabriel]]
+- [[denote:20250203T231815][Gedanken zur heutigen Konferenz]]
+- [[denote:20241127T145419][Geschichte Adventskranz]]
+- [[denote:20250627T150323][Geschichte mit Schuhen]]
+- [[denote:20261120T150952][Große Fragen]]
+- [[denote:20250423T104348][Ist Jesus Gott?]]
+- [[denote:20260303T101813][Jahresplanung]]
+- [[denote:20260726T221352][Kath. RU]]
+- [[denote:20241130T230436][Kommentar Mk 10,46-52]]
+- [[denote:20240620T123129][Konferenz]]
+- [[denote:20250203T165239][Konferenz]]
+- [[denote:20250409T154737][Konferenz]]
+- [[denote:20260917T141519][Konferenz]]
+- [[denote:20261130T132935][Konferenz Dezember]]
+- [[denote:20251215T150302][Konferenz Dezember Seekirchen]]
+- [[denote:20260115T162225][Konferenz Jänner]]
+- [[denote:20241126T155100][Konferenz November]]
+- [[denote:20261005T142707][Konferenz Oktober]]
+- [[denote:20260318T160819][Konferenz Seekirchen]]
+- [[denote:20260423T162048][Konferenz Seekirchen]]
+- [[denote:20260518T160729][Konferenz Seekirchen]]
+- [[denote:20260318T172718][Liessmann Kritik Schulsystem]]
+- [[denote:20261125T094044][Mathematik Schularbeit]]
+- [[denote:20261125T094044][mathematik-schularbeit]]
+- [[denote:20261125T094044][mathematik-schularbeit]]
+- [[denote:20250401T085842][Mensch wo bist du? (Fürbitten)]]
+- [[denote:20241109T221305][Neue Themen]]
+- [[denote:20250316T084920][Neue Themen für die 4. Klassen]]
+- [[denote:20241226T144325][Neue Themen nach Weihnachten]]
+- [[denote:20240628T140224][Notenkonferenz]]
+- [[denote:20250627T140032][Notenkonferenz]]
+- [[denote:20260129T143134][Notenkonferenz MS Mattsee]]
+- [[denote:20260202T134250][Notenkonferenz Seekirchen]]
+- [[denote:20241023T130855][Oktober Konferenz]]
+- [[denote:20251219T083600][RU Ideen der 3d]]
+- [[denote:20250512T085110][Schlussgottesdienst]]
+- [[denote:20240705T090015][Schlusskonferenz]]
+- [[denote:20250606T094907][Schönheit von Gottes Schöpfung]]
+- [[denote:20260316T095256][Schulbücher Religion SJ. 2026-27]]
+- [[denote:20250107T082318][Schule einrichten]]
+- [[denote:20250203T163927][Schulskirennen]]
+- [[denote:20250626T091715][Stellungnahme]]
+- [[denote:20260513T081453][Stundenplan]]
+- [[denote:20260513T084925][Stundenplan Mattsee]]
+- [[denote:20261118T002308][test]]
+- [[denote:20261118T002308][test]]
+- [[denote:20261118T002308][test]]
+- [[denote:20261106T090422][Themen Firmung]]
+- [[denote:20250415T095936][Themen für Ostern]]
+- [[denote:20250721T105215][Unterricht organisieren]]
+- [[denote:20261108T134758][Vorbereitung Unterricht]]
+- [[denote:20260123T091818][Warum stellen wir Fragen]]
+- [[denote:20241205T095119][Weihnachtsgottesdienst]]
+- [[denote:20261104T215252][Zusammenfassung schreiben]]
+#+END:
+
+* Literatur & Quellen zum Thema
+#+BEGIN: denote-links :regexp "_schule.*_biblio\\|_biblio.*_schule" :sort-by-component title :reverse-sort nil :id-only nil
+- [[denote:20260726T221352][Kath. RU]]
+#+END:
+
+* Rückverweise (Backlinks auf diese MOC)
+#+BEGIN: denote-backlinks :sort-by-component title :reverse-sort nil :id-only nil :this-heading-only nil
+
+#+END:
+
+* Offene Gedanken & Nächste Schritte
+- [ ] Welcher Teilbereich fehlt noch?
