@@ -1,0 +1,34 @@
+#+TITLE: Zeitgeschichts-Tagebuch
+#+STARTUP: overview
+#+TAGS: { oesterreich(a) deutschland(d) europa(e) welt(t) } politics(p) wahlen(w) justiz(j) sicherheit(s) medien(m) gesundheit(g) wirtschaft(f)
+#+TODO: BEOBACHTEN(b) RECHERCHIEREN(r) | ABGESCHLOSSEN(a) ARCHIVIERT(x)
+
+* 2026
+** 2026-12 Dezember
+*** 2026-12-09 Mittwoch
+
+**** BEOBACHTEN Haftanstalt und Psychiatrie: Wie hunderte „Quarantäneverweigerer“ in der Corona-Zeit zwangsverwahrt wurden - Multipolar - Magazin :politics:
+:PROPERTIES:
+:EREIGNISDATUM: <2026-12-09 Mi>
+:ORT: Deutschland
+:AKTEURE: 
+:QUELLE: [[https://multipolar-magazin.de/artikel/corona-haftanstalt-psychiatrie][Haftanstalt und Psychiatrie: Wie hunderte „Quarantäneverweigerer“ in der Corona-Zeit zwangsverwahrt wurden - Multipolar - Magazin]]
+:END:
+
+***** Zusammenfassung & Fakten
+- *Zitat / Auszug:* Wie gingen die Behörden mit Menschen um, die während der Corona-Zeit eine Absonderung ablehnten?
+- *Was ist passiert?* 
+
+***** Hintergründe & Kontext
+- 
+
+***** Öffentliche Debatte & Reaktionen
+- *Position A:* 
+- *Position B:* 
+
+***** Eigene Notizen & Einordnung (aus Österreich)
+- 
+
+***** Offene Punkte / Nachverfolgung
+- [ ] 
+

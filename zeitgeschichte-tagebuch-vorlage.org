@@ -1,0 +1,39 @@
+#+TITLE: Zeitgeschichts-Tagebuch (Vorlage)
+#+STARTUP: overview
+#+TAGS: politik(p) wahlen(w) justiz(j) sicherheit(s) oesterreich(a) deutschland(d) europa(e) medien(m)
+#+TODO: BEOBACHTEN(b) RECHERCHIEREN(r) | ABGESCHLOSSEN(a) ARCHIVIERT(x)
+
+* Anleitung zur Nutzung in Emacs
+- Diese Datei nutzt die klassische *Datetree-Struktur* (=Jahr -> Monat -> Tag=), wie sie auch von =org-capture= verwendet wird.
+- Neue Einträge können einfach unter dem jeweiligen Datum als Überschrift der Ebene 4 (=****=) eingefügt werden.
+- Über den =PROPERTIES=-Block lassen sich Ort, Akteure, Quellen und eigene Einschätzungen sauber festhalten und später mit =org-sparse-tree= (=C-c /=) oder =org-agenda= durchsuchen.
+
+* 2026
+** 2026-12 Dezember
+*** 2026-12-09 Mittwoch
+**** BEOBACHTEN Kurztitel des Ereignisses :politik:deutschland:
+:PROPERTIES:
+:EREIGNISDATUM: <2026-12-09 Mi>
+:ORT: Ort / Land
+:AKTEURE: Beteiligte Personen, Parteien oder Institutionen
+:QUELLE: Medienbericht, Gesetzestext, URL oder eigene Beobachtung
+:END:
+
+***** Zusammenfassung & Fakten
+- *Was ist passiert?* Kurze, sachliche Beschreibung des Kernereignisses.
+- *Zahlen & Daten:* Wichtige Ergebnisse, Fristen oder Beschlüsse.
+
+***** Hintergründe & Kontext
+- Warum ist das Ereignis relevant?
+- Welche Vorgeschichte führt dazu?
+
+***** Öffentliche Debatte & Reaktionen
+- *Position A:* Argumente der Befürworter / Beteiligten.
+- *Position B:* Argumente der Kritiker / Opposition.
+
+***** Eigene Notizen & Einordnung (aus Österreich)
+- Persönliche Gedanken, Parallelen zu früheren Ereignissen oder offene Fragen für spätere Nachträge.
+
+***** Offene Punkte / Nachverfolgung
+- [ ] Urteil oder Abschlussbericht abwarten
+- [ ] Weitere Entwicklung in 6 Monaten prüfen

@@ -1,0 +1,126 @@
+#+title:      Textbasierte Spiele in Emacs
+#+date:       [2026-12-09 Mi 10:29]
+#+filetags:   :emacs:
+#+identifier: 20261209T102931
+
+Für ein fertiges, durchprogrammiertes Text-Adventure ohne eigenes Schreiben stehen dir in Emacs drei Optionen offen:
+
+* Der eingebaute Klassiker: Dunnet (sofort spielbar)
+
+Du musst nichts installieren – das Spiel ist bereits fest in Emacs integriert.
+
+- Start: Drücke M-x, tippe dunnet und bestätige mit Enter.
+
+- Stil: Es beginnt wie ein klassisches Höhlen-Abenteuer (Zork), entwickelt sich aber schnell zu einem surrealen Tech- und Unix-Rätsel.
+
+- Wichtigste Befehle: look (umschauen), n / s / e / w (Richtungen), take [gegenstand] (nehmen), i (Inventar), examine [objekt] (untersuchen), save [datei] (speichern).
+
+* Das interaktive Lern-Adventure: orgdungeon
+
+Ein spezielles Text-Adventure für Emacs-Nutzer, das komplett auf Org-Mode-Dateien basiert.
+
+- Inhalt: Du erkundest zusammen mit einem Roboterhund namens Emi einen geheimnisvollen Komplex und löst Rätsel, indem du echte Emacs-Tastenkürzel, Textmanipulationen und kleine Emacs-Lisp-Befehle anwendest.
+
+- Bezug: Über das GitHub-Repository (orgdungeon) herunterladen und die Start-Datei im Org-Mode öffnen.
+
+* Klassische Z-Machine-Adventures (z. B. Zork) mit malyon
+
+Wenn du berühmte Text-Adventures aus den 1980ern (wie Zork, The Hitchhiker's Guide to the Galaxy oder Planetfall) spielen möchtest:
+
+- Paket installieren: Installiere über M-x package-install das Paket malyon (einen Z-Code-Interpreter in Emacs Lisp).
+
+- Spielen: Starte es mit M-x malyon und wähle eine heruntergeladene Spieldatei im .z3-, .z5- oder .z8-Format aus (zahlreiche kostenlose Fan- und Klassiker-Titel findest du im Interactive Fiction Archive).
+
+* Anleitung, wo du kostenlose .z5-Spieldateien für =malyon= findest
+
+Kostenlose Z-Machine-Spieldateien (.z5, aber auch .z3, .z8 und .zblorb, die malyon alle unterstützt) findest du am besten über die Interactive Fiction Database (IFDB) und das IF Archive.
+
+** Übersichtliche Suche mit Bewertungen: IFDB
+
+Die Interactive Fiction Database (IFDB) ist ein Katalog mit Bewertungen, Beschreibungen und direkten Download-Links:
+
+1. Öffne die IFDB und nutze die Suchleiste oben (z. B. nach Top-Listen oder Stichwörtern wie zcode).
+
+2. Öffne die Seite eines Spiels (beispielsweise Photopia, Spider and Web oder Colossal Cave Adventure).
+
+3. Lade im Bereich External Links rechts eine Datei mit der Endung .z5, .z8 oder .zblorb herunter (oft stecken diese auch in einer .zip-Datei, die du vorher entpacken musst).
+
+- Tipp: Für deutschsprachige Spiele kannst du auf IFDB in der Suche language:de eingeben.
+
+** Direktes Datei-Verzeichnis: The IF Archive
+
+Wenn du direkt durch Hunderte kostenlose Spieldateien stöbern möchtest, gehst du ins IF Archive (Z-Code-Verzeichnis):
+
+- Dort liegen über 800 kostenlose Fan- und Wettbewerb-Spiele direkt als .z5- oder .z8-Dateien bereit.
+
+- Für deutschsprachige Spiele gibt es dort ein eigenes deutsches Unterverzeichnis.
+
+** Spiel in Emacs mit malyon starten
+
+1. Speichere die heruntergeladene .z5-Datei in einem Ordner deiner Wahl (z. B. ~/spiele/advent.z5).
+
+2. Starte in Emacs M-x malyon und bestätige mit Enter.
+
+3. Wähle im Dateidialog deine .z5-Datei aus – das Spiel startet sofort im Emacs-Puffer.
+
+- Hinweis: Wenn du bereits ein Spiel geladen hast, kannst du es über M-x malyon-quit beenden, bevor du eine neue Datei öffnest.
+
+* Konkrete Empfehlungen für besonders gute kostenlose .z5-Adventures
+
+Für den Einstieg mit malyon lohnt sich besonders Lost Pig als unterhaltsames und anfängerfreundliches .z5-Adventure – daneben gibt es aber noch weitere kostenlose Klassiker in verschiedenen Genres (auch auf Deutsch).
+
+** Einsteigerfreundlich & Humorvoll (Englisch): 
+
+- Lost Pig :: Humorvolles Fantasy-Adventure, in dem du als nicht besonders heller Ork das entlaufene Schwein deines Chefs suchst. Der Parser ist extrem verzeihend und die Reaktionen sind urkomisch.
+
+- 9:05 (Adam Cadre, 905.z5) :: Kurzweiliger Alltags-Thriller, der in wenigen Minuten durchgespielt ist. Du wachst auf, das Telefon klingelt, und deine ersten scheinbar banalen Entscheidungen führen zu einer überraschenden Wendung.
+
+- The Dreamhold (Andrew Plotkin, dreamhold.z5) :: Speziell für Neulinge entwickeltes Fantasy-Rätselspiel, das ein eingebautes Tutorial- und Hilfesystem mitbringt.
+
+** Story-Fokus & Atmosphäre (Englisch)
+
+- Photopia (Adam Cadre, photopia.z5) :: Emotionales Kurzgeschichten-Adventure, das auf schwere Rätsel verzichtet und stattdessen eine bewegende Geschichte aus verschiedenen Perspektiven erzählt.
+
+- Spider and Web (Andrew Plotkin, Tangle.z5) :: Cleverer Spionage-Thriller, bei dem du in einem Verhör sitzend deine eigene Vergangenheit nachspielst und die Wahrheit geschickt verschleiern musst.
+
+- Anchorhead (Michael S. Gentry, anchor.z8) :: Düsteres Lovecraft-Horror-Adventure, das eine ganze Kleinstadt voller Geheimnisse und unheimlicher Rätsel bietet (Hinweis: liegt als .z8 vor, funktioniert aber genauso problemlos mit malyon).
+
+** Deutschsprachige .z5-Adventures
+
+- A Bear’s Night Out (Übersetzung: bearg.z5) :: Charmanter Klassiker, in dem du als kleiner Teddybär nachts durch ein Haus schleichst und kleine Abenteuer erlebst.
+
+- Die Zeitreise (zeitreis.z5) :: Deutsches Zeitreise-Adventure, bei dem du verschiedene Epochen besuchst.
+
+- Weitere deutsche Titel :: Im deutschen Z-Code-Verzeichnis des IF Archive findest du direkt herunterladbare .z5-Dateien wie Das große Abenteuer oder Sturm über der Insel.
+
+* Schnelle Steuerungstipps für malyon
+
+- Befehle abkürzen :: l für look (umschauen), i für inventory (Inventar), x [objekt] für examine (untersuchen) und z für wait (eine Runde warten).
+
+- Speichern & Laden :: Einfach im Spiel save oder restore eintippen.
+
+* Zork, The Hitchhiker's Guide to the Galaxy oder Planetfall
+
+Und diese Spiele?
+
+Diese drei Klassiker aus den 1980ern stammen vom legendären Studio Infocom und laufen alle als Z-Code-Dateien (.z3 oder .z5) problemlos in malyon – sind aber größtenteils noch kommerziell geschützt und deutlich gnadenloser als moderne Titel.
+
+** Was dich inhaltlich erwartet
+
+- Zork I–III (Fantasy-Schatzsuche) :: Du erkundest das Große Unterirdische Reich voller Labyrinthe, Fallen und Trolle. Es ist der Urvater des Genres – aber berüchtigt dafür, dass man durch kleine Fehler stirbt oder sich den Spielstand unlösbar verbaut.
+
+- The Hitchhiker's Guide to the Galaxy (Sci-Fi-Satire) :: Von Buchautor Douglas Adams selbst mitgeschrieben. Der Humor ist grandios, das Spiel aber berühmt-berüchtigt für seinen extremen Schwierigkeitsgrad (schon das Verlassen des eigenen Hauses zu Beginn ist eine echte Kopfnuss).
+
+- Planetfall (Sci-Fi-Abenteuer mit Herz) :: Du strandest als einfacher Raumschiff-Schrubber auf einem verlassenen Planeten und freundest dich mit dem liebenswerten Roboter Floyd an. Im Vergleich zu Zork und Hitchhiker ist es etwas zugänglicher, verlangt aber immer noch regelmäßiges Speichern.
+
+** Verfügbarkeit & Download für malyon
+
+Im Gegensatz zu den kostenlosen Fan-Spielen im IF Archive liegen die Rechte an den meisten Infocom-Titeln bei Microsoft/Activision, weshalb sie dort nicht einfach zum freien Download bereitstehen:
+
+- Zork I, II & III (Kostenlos / Open Source) :: Microsoft hat den Quellcode sowie die fertigen .z3-Spieldateien von Zork I–III offiziell unter der freien MIT-Lizenz veröffentlicht. Du findest die direkt spielbaren Dateien (z. B. zork1.z3) in den offiziellen GitHub-Repositories (historicalsource/zork1).
+
+- The Hitchhiker's Guide to the Galaxy (Kostenlos im Browser) :: Die BBC bietet die offizielle 30th Anniversary Edition im Browser gratis an. Für Emacs (malyon) müsstest du allerdings selbst nach der .z3/.z5-Spieldatei suchen.
+
+- Planetfall :: Gehört weiterhin zu den kommerziellen Titeln und ist beispielsweise als Teil der Zork Anthology auf GOG.com erhältlich (aus der Installation lassen sich die originalen .dat/.z3-Dateien für malyon extrahieren).
+
+Möchtest du eine kurze Anleitung, wie du die kostenlose zork1.z3-Datei von GitHub herunterlädst und in Emacs startest, oder lieber Tipps für die ersten Züge in Zork?

@@ -1,0 +1,18 @@
+#+title:      Nethack Run
+#+date:       [2026-12-09 Mi 11:38]
+#+filetags:   :emacs:
+#+identifier: 20261209T113840
+
+* Aktueller Run: Zwergen-Walküre
+** Resistenzen & Status
+- [ ] Giftresistenz (Poison)
+- [ ] Feuerresistenz (Fire)
+- [ ] Kälteresistenz (Cold)
+- [ ] Blitzresistenz (Shock)
+- [ ] Reflection / Magic Resistance
+
+** Wichtige Orte & Stashes
+- Ebene 3: Friedlicher Laden (Tränke identifiziert)
+- Minetown (Ebene 4): Lawful Altar -> Holy Water Stash in Kiste
+
+** Dungeon Log

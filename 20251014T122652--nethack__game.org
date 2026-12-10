@@ -9,8 +9,272 @@
 
 ** Tiled Version
 
-* Commands
+* Für den Beginn
+
+** Gute Wahl des Charakters / der Figur
+
+Für den Einstieg in NetHack ist eine Walküre (Valkyrie) als Zwerg (Dwarf) und rechtschaffen (Lawful) die mit Abstand beste Wahl.
+Sie hält am meisten aus, startet mit starker Ausrüstung und verzeiht Anfängerfehler deutlich besser als Magier oder Diebe.
+
+*** Warum Zwergen-Walküre?
+
+- Starke Startausrüstung: Du beginnst mit einem Langschwert und einem Kleinen Schild, was im frühen Spielverlauf für soliden Schaden und gute Verteidigung sorgt.
+- Hohe Überlebensfähigkeit: Zwerge starten mit vielen Lebenspunkten und hoher Konstitution, wodurch sie Treffer besser wegstecken.
+- Freundliche Minen: Die Gnomish Mines (ein wichtiges frühes Gebiet) sind voller Zwerge und Gnome, die dir als Zwerg gegenüber friedlich gesinnt sind und dich nicht sofort angreifen.
+- Gutes Quest-Artefakt: Im späteren Spielverlauf erhält die Walküre den Orb of Fate, der den erlittenen Schaden halbiert und vor vielen Gefahren schützt.
+
+*** Alternative für den Einstieg
+
+- Barbar (Barbarian, Mensch oder Ork, Chaotisch): Ebenfalls extrem robust, startet mit einem Zweihänder (oder Streitaxt) und besitzt eine natürliche Giftresistenz ab Stufe 1 – das rettet vielen Anfängern bei Bissen von Riesenspinnen oder Schlangen das Leben.
+
+*** Überlebenstipps für deine ersten Züge
+
+- Schütze dein Haustier: Dein kleiner Hund oder deine Katze tötet anfangs oft stärkere Gegner als du selbst. Lass dein Tier kämpfen und wirf ihm ab und zu Leckerlis (t für throw) zu, damit es zahm bleibt.
+- Iss keine alten Leichen: Iss nur Monster, die du gerade eben selbst besiegt hast (sonst droht tödliche Lebensmittelvergiftung) – und iss niemals Katzen, Hunde oder Kobolde.
+- Teste Tränke und Schriftrollen nicht blind: Tränke können lähmen oder vergiften; lege Gegenstände zuerst auf einen Altar (falls du einen findest) oder lass dein Haustier darüberlaufen (wenn dein Tier vor einem Gegenstand zurückschreckt, ist er verflucht).
+
+** Commands
+Für den ersten Dungeon-Run in NetHack reichen rund 15 grundlegende Tastenkürzel – besonders wichtig ist dabei die Unterscheidung zwischen Groß- und Kleinschreibung.
+
+*** Bewegung & Erkundung
+
+- Bewegen & Angreifen: h j k l (links, unten, oben, rechts) und y u b n (diagonal) – oder einfach die Pfeiltasten / Ziffernblock, falls aktiviert. Gegen ein Monster laufen greift es direkt an.
+- Suchen: s – nach versteckten Türen oder Fallen suchen (oft 5–10 Mal hintereinander drücken, z. B. 10s).
+- Tür öffnen / schließen: o (open) / c (close) + Richtungstaste.
+- Treppen steigen: < (nach oben) / > (nach unten).
+- Eine Runde warten / ausruhen: . (Punkt).
+
+*** Inventar & Ausrüstung
+
+- Inventar anzeigen: i
+- Gegenstand aufheben / ablegen: , (Komma) / d (drop).
+- Waffe ziehen: w (wield).
+- Rüstung anziehen / ausziehen: W (Wear) / T (Take off).
+- Ring / Amulett anlegen: P (Put on) / R (Remove).
+
+*** Überleben & Aktionen
+
+- Essen: e (eat) – um nicht zu verhungern.
+- Tränke trinken / Schriftrollen lesen: q (quaff) / r (read).
+- Werfen / Schießen: t (throw) / f (fire mit angelegter Fernkampfwaffe).
+- Beten (Notfall-Rettung): #pray – rettet dich bei extrem wenig Lebenspunkten oder akutem Verhungern, aber nur selten nutzen, sonst wird dein Gott wütend.
+- Spiel speichern & beenden: S (großes S) – speichert den aktuellen Stand und schließt das Spiel (bei Tod wird der Spielstand automatisch gelöscht).
+
+(Tipp: Mit ? rufst du im Spiel jederzeit die eingebaute Hilfe und komplette Tastenbelegung auf, und mit / klickst oder fährst du über ein Symbol auf der Karte, um zu erfahren, was es bedeutet.)
+
+** Gegenstände testen
+
+In NetHack solltest du unbekannte Gegenstände niemals einfach auf Verdacht trinken, lesen oder anziehen, sondern zuerst ihren Fluch-Status (BUC) prüfen und Läden oder Altäre zur Bestimmung nutzen.
+Hier sind die vier wichtigsten und sichersten Tricks zum Identifizieren:
+
+*** Der Haustier- & Altar-Test (Verfluchte Items erkennen)
+
+Bevor du einen Ring anlegst (P) oder eine Schriftrolle liest (r), musst du wissen, ob der Gegenstand verflucht (cursed) ist – verfluchte Ringe lassen sich nämlich nicht mehr abnehmen:
+
+- Haustier-Test: Lege deine gesammelten Gegenstände auf den Boden (d) und warte, bis dein Hund oder deine Katze darüberläuft. Wenn das Tier vor einem Feld zurückschreckt oder sich weigert, darauf zu treten („moves only reluctantly“), ist der Gegenstand verflucht.
+
+- Altar-Test: Findest du einen Altar (_), lege die Gegenstände darauf ab. Ein kurzes Aufblitzen zeigt dir sofort den Status an: Bernsteinfarben/Gold = gesegnet (blessed), Schwarz = verflucht (cursed), kein Leuchten = unverflucht (uncursed).
+
+*** Preis-Identifikation im Laden
+
+Händler im Dungeon verraten dir anhand des Kauf- oder Verkaufspreises die genaue Preisklasse eines Gegenstands:
+
+- Lass Gegenstände in einem Laden fallen (d), ohne sie zu verkaufen, und schau dir an, wie viel Gold der Händler dir dafür anbietet.
+
+- Ein Trank für 50 Goldstücke ist zum Beispiel harmlos (wie Wasser oder Fruchtsaft), während teure Tränke für 250–300 Goldstücke meist sehr mächtig sind (wie Heilung oder Levitation).
+
+- Tipp: Mit dem Befehl #name kannst du einen Gegenstand sofort selbst beschriften (z. B. 50g oder ungefährlich), damit du den Überblick behältst.
+
+*** Schriftrollen sicher testen
+
+- Leere deinen Rucksack oder lege deine normale Rüstung und Waffe kurz ab, bevor du eine unverfluchte Schriftrolle liest (r). So verhinderst du, dass eine Scroll of Destroy Armor deine gute Rüstung pulverisiert.
+
+- Die wichtigste Schriftrolle ist die Scroll of Identify (meist die günstigste Schriftrolle für ca. 20 Goldstücke). Sobald du sie gefunden hast, nutze sie bevorzugt für unbekannte Ringe, Amulette und Zauberstäbe.
+
+*** Ringe sicher testen
+
+- Lege einen Ring erst an (P), wenn dein Haustier darübergelaufen ist und er garantiert nicht verflucht ist.
+
+- Schau dir nach dem Anlegen sofort deine Statuszeile unten (z. B. Rüstungsklasse AC oder Stärke St) an und schlage einmal in die Luft oder gegen ein schwaches Monster – viele Ringe verraten ihre Wirkung (wie +1 Protection, Regeneration oder Invisibility) sofort durch eine Statusänderung.
+
+- Vorsicht: Manche Ringe wie Ring of Polymorph oder Ring of Aggravate Monster haben unangenehme Effekte – teste Ringe deshalb immer in einem ruhigen, leeren Raum.
+
+** Zauberstäbe (Wands) sicher auf dem Boden ausprobieren
+
+Das sogenannte Engrave-Testing (Eingravieren auf dem Boden) ist in NetHack die sicherste Methode, um unbekannte Zauberstäbe zu identifizieren, ohne sich selbst oder seine Ausrüstung mit einem Feuerball oder Todesstrahl zu treffen.
+
+*** Schritt-für-Schritt-Anleitung (E)
+
+1. Freies Feld suchen: Stelle dich auf ein leeres Bodenfeld (nicht auf einen Altar, Brunnen oder eine Treppe) in einem ruhigen Raum ohne Monster.
+2. Gravieren starten: Drücke E (großes E für Engrave).
+3. Zauberstab auswählen: Wähle den Buchstaben deines unbekannten Zauberstabs aus (wenn noch Staub-Text auf dem Boden liegt, wähle ihn auszutauschen/hinzuzufügen – idealerweise gravierst du vorher mit den Fingern - ein x in den Staub, damit du den Unterschied merkst).
+4. Text eingeben: Tippe ein kurzes Zeichen wie x und bestätige mit Enter.
+
+*** Was die Meldung dir verrät
+
+Je nachdem, was mit der Gravur auf dem Boden passiert, erkennst du den Stab oft sofort – und das Spiel benennt viele Stäbe danach sogar automatisch:
+- Wand of Fire / Lightning: Ein Feuerstrahl oder Blitz brennt das Zeichen tief in den Boden ein (das Spiel identifiziert ihn sofort!).
+- Wand of Cold / Frost: Eine Eisschicht bildet sich auf dem Boden.
+- Wand of Digging: Ein tiefes Loch gräbt sich in den Boden (oder der Boden bricht auf, falls du nicht im ersten Dungeon-Level bist – Vorsicht: nicht über einem Laden machen!).
+- Wand of Striking / Force: Die Gravur wird durch einen unsichtbaren Kraftstoß weggefegt.
+- Wand of Teleportation / Cancellation / Make Invisible: Deine bestehende Staub-Gravur verschwindet plötzlich spurlos.
+- Wand of Polymorph: Dein eigenes Aussehen ändert sich kurz, oder die Gravur verwandelt sich.
+- Wand of Sleep / Death: Der Stab schreibt ganz normal wie ein Stift in den Staub, ohne dass etwas passiert – so weißt du aber sofort, dass es ein Kampf-Stab ist (und kannst ihn später vorsichtig gegen ein Monster richten).
+
+(Wichtige Ausnahme: Richte niemals einen ungetesteten Stab mit z (zap) gegen eine Wand – ein abprallender Blitz- oder Todesstrahl trifft sonst dich selbst!)
+
+** Heiliges Wasser
+
+In NetHack stellst du heiliges Wasser (Holy Water) her, indem du normale Flaschen mit klarem Wasser auf einen Altar deiner eigenen Gesinnung (Alignment) legst und dort betest (#pray).
+Da heiliges Wasser eines der mächtigsten Werkzeuge im Spiel ist (es entflucht Gegenstände, segnet Schriftrollen/Rüstungen und verletzt Untote schwer), lohnt sich dieses Ritual in jedem Durchlauf.
+
+*** Schritt-für-Schritt-Anleitung
+
+
+1. Unidentifizierte Tränke zu klarem Wasser auswaschen
+
+Du brauchst leere oder mit klarem Wasser (potions of clear water) gefüllte Flaschen:
+- Lege alle unidentifizierten Tränke, die du nicht brauchst (am besten unverfluchte), und stelle dich über einen Brunnen ({) oder ein Wasserfeld.
+- Nutze den Befehl #dip (eintauchen) und tauche die unnützen Tränke in das Wasser – die Farbe wird dadurch ausgewaschen und es entsteht klares Wasser (potion of clear water).
+- Wichtig: Nicht am Brunnen trinken oder aus Versehen den Brunnen austrocknen lassen, bevor du fertig bist, da sonst böse Wasserdämonen erscheinen können.
+
+*** Einen passenden Altar finden
+
+- Suche einen Altar (_), der deiner eigenen Gesinnung (Lawful, Neutral oder Chaotic) entspricht.
+- Tipp: Falls du einen Altar einer fremden Gesinnung findest, kannst du ihn oft bekehren, indem du darauf eine frische Monsterleiche opferst (#offer), während kein Priester im Raum ist. (Achtung: Bei Priestern im Tempel führt das zum Kampf!)
+
+*** Wasser segnen lassen
+
+1. Stelle dich direkt auf das Feld mit deinem Altar (_).
+2. Lege alle deine Flaschen mit klarem Wasser auf den Altar (d). (Achte darauf, dass wirklich nur das Wasser und keine anderen Gegenstände auf dem Altar liegen.)
+3. Prüfe sicherheitshalber, ob dein Gott dir wohlgesinnt ist (du solltest in letzter Zeit nicht zu oft gebetet oder deine Gesinnung verletzt haben).
+4. Gib den Befehl #pray ein und bestätige.
+5. Ein helles Licht leuchtet auf und alle Flaschen auf dem Altar verwandeln sich in gesegnetes klares Wasser (Holy Water).
+
+*** So nutzt du dein heiliges Wasser richtig
+
+- Gegenstände entfluchen oder segnen: Tauche einen verfluchten Ring, eine Waffe oder eine wichtige Schriftrolle (wie Scroll of Enchant Weapon/Armor oder Scroll of Identify) mit #dip in eine Flasche Holy Water.
+- Verfluchte Rüstung abnehmen: Wenn du bereits einen verfluchten Ring trägst, wirf eine Flasche Holy Water mit t direkt auf deinen eigenen Standort (oder trinke sie im Notfall mit q), um alle angelegten Gegenstände auf einmal zu entfluchen.
+
+** Sokoban, die Gnomish Mines oder den ersten wichtigen Wunsch (Wish)
+
+Diese drei Meilensteine bilden in NetHack das klassische „Early Game“-Rückgrat, das deinen Charakter von einem zerbrechlichen Anfänger zu einem echten Abenteurer macht.
+Hier ist der ideale Fahrplan, in welcher Reihenfolge du sie angehst und was dort jeweils auf dich wartet:
+
+*** Die Gnomish Mines (Minenstadt / Minetown)
+
+- Wo: Zwischen Dungeon-Ebene 2 und 4 findest du eine zweite Treppe nach unten, die in die Gnomish Mines abzweigt.
+- Warum wichtig: Als Zwergen-Walküre sind dir die Zwerge und Gnome dort friedlich gesinnt. In der Minetown (meist Ebene 4 oder 5 der Minen) findest du mehrere Läden (ideal zum Preis-Identifizieren!), einen Priester, der gegen Gold deine Rüstung segnet, und einen garantierten Altar für dein heiliges Wasser.
+- Vorsicht: Gehe noch nicht ganz bis ans unterste Ende der Minen (Mines' End), bevor du nicht etwas bessere Rüstung hast – dort lauern oft gefährliche Gegner wie Mumien oder Oger. Kehre nach Minetown erst einmal in den Hauptdungeon zurück.
+
+*** Sokoban (Das Felsbrocken-Rätsel)
+
+- Wo: Zwischen Ebene 6 und 10 des Hauptdungeons findest du eine weitere Abzweigung mit einer Treppe nach oben, die in die Sokoban-Ebenen führt.
+- Warum wichtig: Du musst dort Felsbrocken in Löcher schieben (wie beim klassischen Kistenschieber-Spiel Sokoban). Wenn du alle vier Ebenen löst, erwartet dich am Ende garantiert eines der zwei besten frühen Items im ganzen Spiel: entweder ein Bag of Holding (Nimmervoller Beutel, reduziert das Gewicht deines Gepäcks massiv) oder ein Amulet of Reflection (wirft tödliche Strahlen von Drachen oder Zauberstäben zurück).
+- Goldene Regel: Zerstöre in Sokoban niemals einen Felsbrocken (z. B. mit einer Spitzhacke oder einem Wand of Striking) und quetsche dich nicht an einem Stein vorbei – das verärgert deinen Gott (verringert dein Glück/Luck) und macht das Rätsel oft unlösbar.
+
+*** Der erste Wunsch (Wish)
+
+- Woher: Mit etwas Glück findest du eine Zauberlampe (magic lamp, oft in einem Lampenladen in Minetown), einen Wand of Wishing oder einen Thron, der dir einen Wunsch gewährt.
+- Was du dir zuerst wünschst: Wenn du einen Wunsch frei hast, tippe exakt:
+	- blessed greased +2 gray dragon scale mail (falls du noch kein Amulet of Reflection aus Sokoban hast – sie verleiht dir Reflection und extrem hohe Rüstung)
+	- oder blessed greased +2 silver dragon scale mail (falls du bereits Reflection hast – diese Rüstung verleiht dir stattdessen Magic Resistance, was dich vor sofortigen Todeszaubern und Verwandlungsfallen schützt).
+
+- (Hinweis: Bei Zauberlampen reicht oft das normale Wünschen nach gray dragon scale mail oder silver dragon scale mail, da die Lampe nur einen einzigen Wunsch gewährt – tippe niemals ein falsches Wort, sonst ist der Wunsch weg!)
+
+** Leichen essen
+
+In NetHack übernimmst du viele dauerhafte Immunitäten (Resistenzen), indem du die frischen Leichen (Corpses) bestimmter Monster isst (e).
+Die vier wichtigsten elementaren Resistenzen für die erste Spielhälfte sind:
+
+*** Giftresistenz (Poison Resistance) – Überlebenswichtig!
+
+- Warum: Schützt vor tödlichen Vergiftungen durch Bisse von Riesenspinnen, Skorpionen und vergifteten Pfeilfallen (ohne Giftresistenz kann ein einziger Treffer zum sofortigen Tod führen).
+- Was du essen solltest: Frische Leichen von Killerbienen (killer bee), Riesenspinnen (giant spider), Skorpionen (scorpion), Schlangen (snake) oder Stechmücken (giant mosquito). (Hinweis: Als Barbar hast du diese Resistenz schon ab Stufe 1!)
+
+*** Feuerresistenz (Fire Resistance)
+
+- Warum: Schützt vor Feueratem von roten Drachen und Höllenhunden, Feuerfallen und explodierenden Tränken (und verhindert, dass deine Schriftrollen und Tränke verbrennen).
+- Was du essen solltest: Frische Leichen von Feuerameisen (fire ant), Höllenhunden (hell hound), roten Drachen (red dragon) oder Pyrolisken (Vorsicht: Pyrolisken nicht anschauen – vor dem Kampf Augen verbinden!).
+
+*** Kälteresistenz (Cold Resistance)
+
+- Warum: Schützt vor Eisatem weißer Drachen und Frostkugeln (und verhindert, dass deine Tränke im Rucksack zerspringen).
+- Was du essen solltest: Frische Leichen von weißen Drachen (white dragon), Winterwölfen (winter wolf), Yetis oder Frostriesen (frost giant).
+
+*** Schock-/Blitzresistenz (Shock Resistance)
+
+- Warum: Schützt vor tödlichen Blitzstrahlen blauer Drachen und abprallenden Blitz-Zauberstäben (Wand of Lightning).
+- Was du essen solltest: Frische Leichen von blauen Drachen (blue dragon), Energiewirbeln (energy vortex) oder blauen Gelees (blue jelly) (Achtung: Blaue Gelees fügen beim bloßen Berühren/Schlagen Elektroschaden zu – aus der Ferne besiegen!).
+
+*** 3 goldene Essens-Regeln für Monsterleichen
+
+1. Nur frisch essen: Iss eine Leiche nur, wenn du das Monster gerade selbst getötet hast (innerhalb der letzten ~30–50 Züge). Alte Leichen verursachen tödliche Lebensmittelvergiftung!
+
+2. Niemals verrottende oder ungenießbare Gegner essen: Lass die Finger von Kobolden, Zombies, Mumien, Ghulen, Fledermäusen (machen betrunken/verwirrt) sowie Hunden und Katzen (verärgert deinen Gott massiv).
+
+3. Wahrscheinlichkeit: Nicht jede gegessene Leiche gibt sofort die Resistenz (bei kleinen Monstern wie Feuerameisen liegt die Chance oft bei 20–30 %, bei Drachen bei 100 %). Sobald du eine Meldung wie „You feel healthy!“ (Gift) oder „You feel warm!“ (Kälte) siehst, hast du die Resistenz dauerhaft erworben.
+
+
 
 * Wiki
 
 * Tutorial
+
+Mit einer geteilten Fensteransicht (=C-x 3=) und einem globalen Org-Capture-Shortcut (=C-c c=) kannst du während einer NetHack-Session wichtige Funde, Altäre und Vorräte notieren, ohne deinen Spielfluss zu unterbrechen.
+
+** Die ideale Bildschirm-Aufteilung in Emacs
+
+Wenn du NetHack im linken Fenster spielst (über =M-x nethack= oder =vterm=), öffnest du dir rechts daneben eine kompakte Org-Notizdatei:
+1. Drücke =C-x 3=, um das Emacs-Fenster vertikal in zwei Hälften zu teilen.
+2. Wechsle mit =C-x o= in das rechte Fenster und öffne mit =C-x C-f= eine Datei wie =~/nethack-run.org=.
+3. Mache das Notizfenster bei Bedarf schmaler (=C-x {=), damit die Dungeon-Karte links genug Platz hat.
+
+** Blitzschnelle Notizen per =org-capture= (ohne Fensterwechsel)
+
+Noch bequemer ist es, wenn du einen Fund mitten im Spiel mit einem Tastenkürzel festhältst, ohne überhaupt den Cursor aus dem NetHack-Puffer bewegen zu müssen. Füge dafür diese Vorlage in deine init.el ein:
+
+#+begin_src emacs-lisp
+(global-set-key (kbd "C-c c") 'org-capture)
+
+(setq org-capture-templates
+      '(("n" "NetHack Notiz" entry
+         (file+headline "~/nethack-run.org" "Dungeon Log")
+         "* %^{Kategorie|Altar|Laden|Stash|Gefahr} (Ebene %^{Ebene}): %?\n  %U")))
+#+end_src
+
+
+- So funktioniert es im Spiel: Drücke einfach =C-c c= und dann =n=. Emacs fragt dich im Minibuffer kurz nach der Kategorie (z. B. Altar oder Stash für dein Vorratslager) und der Dungeon-Ebene, öffnet ein kleines Eingabefeld und schließt es mit =C-c C-c= sofort wieder – dein Fokus landet automatisch wieder im Spiel.
+
+** Praktische Org-Vorlage für =~/nethack-run.org=
+
+In deiner Datei kannst du dir eine kleine Checkliste anlegen, die du mit =C-c C-c= auf den Checkboxen ([ ]) abhakst:
+
+#+begin_src org-mode
+   * Aktueller Run: Zwergen-Walküre
+   ** Resistenzen & Status
+      - [ ] Giftresistenz (Poison)
+      - [ ] Feuerresistenz (Fire)
+      - [ ] Kälteresistenz (Cold)
+      - [ ] Blitzresistenz (Shock)
+      - [ ] Reflection / Magic Resistance
+
+   ** Wichtige Orte & Stashes
+     - Ebene 3: Friedlicher Laden (Tränke identifiziert)
+     - Minetown (Ebene 4): Lawful Altar -> Holy Water Stash in Kiste
+
+   ** Dungeon Log 
+#+end_src
+
+* Ziel des Spiels
+
+Das Hauptziel in NetHack ist es, das Amulett von Yendor (Amulet of Yendor) aus den tiefsten Tiefen der Unterwelt (Gehennom) zu bergen, damit bis an die Oberfläche zurückzukehren und es auf dem Hochaltar deiner eigenen Gottheit in der Astralebene zu opfern, um zur Unsterblichkeit aufzusteigen (Ascension).
+
+Der grobe Ablauf bis zum Sieg
+
+1. Vorbereitung & Ausrüstung (Ebenen 1–20): Du erkundest den Hauptdungeon, die Gnomish Mines und Sokoban, um Erfahrung, starke Rüstung und Resistenzen zu sammeln.
+2. Die Klassen-Quest: Ab Erfahrungsstufe 14 absolvierst du die spezielle Quest deiner Charakterklasse, um dein mächtiges Klassen-Artefakt und die Bell of Opening (Glocke der Öffnung) zu erhalten.
+3. Das Schloss (The Castle): Ganz unten im Hauptdungeon musst du die Zugbrücke einer bewachten Festung überwinden – dort wartet fast immer ein garantierter Wand of Wishing, der dich für das Endspiel ausrüstet.
+4. Abstieg nach Gehennom (Die Unterwelt): Unterhalb des Schlosses durchquerst du rund 20 labyrinthische Höllen-Ebenen, besiegst die Dämonenfürsten und holst dir zwei weitere Ritual-Gegenstände (den Candelabrum of Invocation und das Book of the Dead).
+5. Das Ritual & das Amulett: Ganz unten führst du mit Glocke, Kerzenleuchter und Totenbuch ein Ritual durch, öffnest den geheimen Turm des Wizard of Yendor, besiegst ihn und nimmst das Amulett von Yendor an dich.
+6. Die Flucht nach oben (Ascension Run): Mit dem Amulett im Gepäck musst du alle ~45–50 Ebenen wieder hinaufklettern – während dich der wiederauferstehende Wizard of Yendor verfolgt, Monster deine Bewegungen sabotieren und du am Ende die vier Elementarebenen (Erde, Luft, Feuer, Wasser) sowie die Astralebene überleben musst, um das Amulett schließlich auf dem richtigen Hochaltar zu opfern.
