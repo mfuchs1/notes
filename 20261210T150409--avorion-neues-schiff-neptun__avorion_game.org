@@ -1,0 +1,295 @@
+#+title:      Avorion - neues Schiff Neptun
+#+date:       [2026-12-10 Do 15:04]
+#+filetags:   :avorion:game:
+#+identifier: 20261210T150409
+
+* Neues Schiff Neptun
+
+Für das Mid Game (ca. 7 bis 10 Subsystem-Slots) ist der Carrier - Neptune [10-Slot] tatsächlich bereits die beste Allzweckwaffe in Mighty Brankors Flotte.
+Während andere Schiffe dieser Klasse (wie der Mining Cruiser Sparta oder das Battleship Mars) entweder auf Industrie oder reinen Kampf spezialisiert sind, vereint die Neptune alle drei Disziplinen ohne echte Schwächen in einem Schiff.
+
+** Warum die Neptune die beste Wahl ist
+
+- Alles gleichzeitig möglich. Durch die 30 Geschütz-Hardpoints kannst du vorne vollwertige Kampfwaffen (Raketenwerfer, Bolter) montieren, während an den Seiten genug Plätze für R-Mining- und R-Salvaging-Laser frei bleiben.
+
+
+- Riesiger Hangar für Drohnen. Mit Platz für bis zu 24 Jäger (2 Staffeln) kannst du gleichzeitig eine Staffel R-Mining-Jäger zum Erzabbau und eine Staffel Bergungsjäger (R-Salvaging) zum Abwracken von Wracks ausschicken, während du selbst kämpfst.
+
+- Hohe Überlebensfähigkeit. Mit knapp 970.000 Hüllenpunkten und 340.000 Schildpunkten hält sie selbst in Sektoren rund um die Barriere (Trinium/Xanion-Gebiet) problemlos schweren Angriffen stand.
+
+- Großer Frachtraum. Im Gegensatz zu reinen Kriegsschiffen wie der Tanuki hat die Neptune genug Frachtkapazität, um große Mengen an unverarbeitetem Erz (R-Mining) und Wrackteilen aufzunehmen, ohne ständig eine Raffinerie anfliegen zu müssen.
+
+** Alternativen (falls du weniger Slots hast)
+
+Falls du im frühen Mid Game noch keine 10 Slots freigeschaltet hast, sind dies die besten Alternativen von Brankor:
+
+- Mining Frigate Delphi [V.3] (5–6 Slots). Ideal für den Übergang (Naonit/Trinium), bietet aber deutlich weniger Feuerkraft für schwere Gefechte.
+
+- Battle Carrier Tanuki [V.2] (10 Slots). Etwas wendiger und noch stärker auf direkten Kampf ausgelegt als die Neptune, hat aber weniger Frachtraum für großes R-Mining.
+
+** Empfohlene Subsystem-Ausrüstung für die Neptune
+
+Damit die Neptune als Allzweckwaffe funktioniert, solltest du folgende Module einbauen:
+
+1. Transporter-Software (Pflicht). Ermöglicht deinen Mining- und Bergungsjägern, gesammeltes Erz direkt im Flug in deinen Frachtraum zu laden.
+
+2. 2× Jäger-Subsysteme. Schaltet alle Hangar-Slots für deine Abbau- und Bergungsstaffeln frei.
+
+3. Geschützkontrollsysteme (TCS). Erhöht die Anzahl der gleichzeitig nutzbaren Kampf-, Mining- und Abwracktürme.
+
+4. Hyperraum- & Schildverstärker. Sorgt für schnelle Sprünge zwischen Sektoren und fängt Torpedo-Treffer ab.
+
+** Schiff umbauen auf Trinium / Xanion
+
+Wenn dir bereits Xanion zur Verfügung steht, kannst du die Neptune auf ihr volles Mid-Game-Potenzial vor der Barriere aufrüsten.
+
+Mighty Brankor baut seine Schiffe so, dass im Inneren leere Framework-Blöcke (Gerüstblöcke) versteckt sind, die du im Baumodus (Taste B) mit dem Transform-Werkzeug direkt in Funktionsblöcke umwandeln kannst, ohne das äußere Design zu verändern.
+
+*** Optimale Material-Aufteilung für die Neptune (bis Xanion)
+
+1. System-Frameworks im Inneren umwandeln (Xanion):
+
+   - Öffne den Baumodus (B) :: gehe im Filter-Menü (oben links, Augensymbol) auf "Nur Framework anzeigen" (oder blende Panzerung aus), um die inneren Platzhalter sichtbar zu machen.
+
+   - Schildgeneratoren (Xanion) :: Wandle einen Großteil der inneren Frameworks in Xanion-Schildgeneratoren um, da Xanion im Vergleich zu Naonit/Trinium die stärksten Schilde vor der Barriere liefert.
+
+   - Generatoren & Energiespeicher (Xanion) :: Rüste auch die Reaktor-Frameworks auf Xanion auf, damit deine Energie für Schilde, Boost und Plasma-/Railgun-Türme dauerhaft reicht.
+
+   - Hyperraumkerne & Computerkerne (Xanion) :: Falls die Neptune nach dem Umbau knapp an Rechenleistung (Processing Power) oder Sprungreichweite ist, wandle weitere Frameworks in Xanion-Computerkerne oder Hyperraumkerne um.
+
+2. Hülle & Struktur leicht halten (Trinium):
+
+   - Panzerung (Armor) :: Lass die äußere Panzerung oder innere Strukturblöcke auf Trinium (oder wandle schwere Eisen-/Titan-Teile in Trinium um) – Trinium ist das leichteste Material im Spiel und sorgt dafür, dass deine Neptune extrem wendig bleibt und schnell beschleunigt.
+
+   - Triebwerke & Steuerdüsen (Trinium/Xanion) :: Halte die Triebwerke auf Trinium (für geringes Gewicht) oder Xanion (für maximalen Schub).
+
+3. Wichtige Funktionsblöcke prüfen:
+
+   - Hangar & Frachtraum :: Diese Blöcke sind materialunabhängig (funktional gleich ab Trinium/Xanion) – stelle sicher, dass du sie nicht versehentlich mit Panzerung überbaust, da sonst deine Jäger nicht mehr starten können.
+
+   - Integritätsfeld-Generatoren (Trinium/Xanion) :: Achte darauf, dass diese aktiven Felder das gesamte Schiff abdecken, damit keine äußeren Geschütz-Hardpoints im Kampf abgesprengt werden.
+
+*** Schneller Umbau-Tipp im Baumodus
+
+- Nutze im Baumodus die Funktion "Schiff auf Material umwandeln" (im Menü rechts unter den Schiffseinstellungen), um die gesamte Basisstruktur der Neptune mit einem Klick auf Trinium zu setzen (für minimales Gewicht), und rüste danach gezielt die Schildgeneratoren und Reaktoren auf Xanion auf.
+
+* Woher bekomme ich richtig gute Waffen / Laser?
+
+Die besten Waffen und Laser bekommst du in Avorion nicht über Zufalls-Drops, sondern durch das Selbstbauen in einer Geschützturmfabrik (Turret Factory) nahe des Galaxiekerns.
+Während Beute aus Kämpfen oder Piraten-Sektoren im Mid-Game oft zu schwache Zufallswerte hat, kannst du dir in Fabriken gezielt High-End-Laser mit extremen Schadenswerten herstellen.
+
+** Die 4 besten Wege zu Top-Waffen
+
+1. Geschützturmfabriken (Turret Factories) nutzen – der beste Weg:
+
+   - Fliege so nah wie möglich an die Barriere (Xanion-Gebiet) heran, da der Tech-Level und Basisschaden der Waffen mit der Nähe zum Zentrum drastisch steigen.
+
+   - Suche nach Sektoren mit Geschützturmfabriken und prüfe dort die angebotenen Blaupausen (jeder Sektor generiert andere Zufallswerte für Schaden, Reichweite und Feuerrate).
+
+   - Erhöhe im Bau-Menü alle Komponenten (wie Servos, Zielcomputer oder Laser-Kompressoren) auf das Maximum, um den DPS-Wert zu vervielfachen – vergiss nicht, aus deinem besten Geschütz direkt in der Fabrik eine Blaupause (Blueprint) zu machen, um damit beliebig viele Kopien oder Jäger zu bauen.
+
+2. Eigene Geschützturmfabrik gründen:
+
+   - In einer eigenen Fabrik (baubar über eine Schiffswerft) kannst du den Seed neu würfeln, bis dir der Zufallsgenerator einen extrem überpowerten Laser (z. B. mit 10.000+ DPS) anbietet.
+
+3. Forschungsstationen (Research Stations) für Upgrades:
+
+   - Stecke 3 bis 5 schwächere Waffen derselben Seltenheitsstufe in eine Forschungsstation, um mit hoher Wahrscheinlichkeit eine Waffe der nächsthöheren Seltenheitsstufe (z. B. Exotisch/Rot oder Legendär/Lila) zu erhalten.
+
+   - Nutze dieses System auch gezielt für R-Mining- und R-Salvaging-Laser, um hohe Effizienzwerte (80 % bis 95 %+) zu bekommen.
+
+4. Versteckte Schätze & Boss-Gegner farmen:
+
+   - Scanne gelbe Sektoren mit einem Objektdetektor-Subsystem nach verlassenen Wracks und geheimen Verstecken, da diese oft exotische Waffen enthalten.
+
+   - Besiege Story-Bosse rund um die Barriere (wie Swoks, AI, Bottan oder Project Exodus), da sie garantiert hochstufige Beute fallen lassen.
+
+* Profi-Tipp für die Neptune (Laser & Bergbau)
+
+- Kampf-Laser :: Achte in Geschützturmfabriken auf Laser mit dem Zusatz "Independent Targeting" (Unabhängige Zielerfassung) – diese feuern automatisch auf Gegner, während du dich auf das Steuern oder andere Ziele konzentrierst.
+
+- Jäger-Blaupausen :: Baue in einer Fabrik einen einzelnen extrem starken R-Mining- oder R-Salvaging-Laser mit möglichst wenig Geschütz-Slots (Größe 1) und mache ihn in einer Jägerfabrik (Fighter Factory) zur Blaupause für deine Neptune-Staffeln.
+
+Suchst du gezielt nach Kampflasern (DPS) oder nach hochstufigen R-Mining- bzw. R-Salvaging-Lasern für deine Neptune, damit ich dir die wichtigsten Komponenten und Werte zum Farmen auflisten kann?
+
+Waffen
+
+
+| Waffentyp                     | Rolle auf der Neptune      | Warum es ideal passt                                         |
+|-------------------------------+----------------------------+--------------------------------------------------------------|
+| Plasma-Geschütze              | Schildbrecher (Hauptwaffe) | Räumen Schilde auf mittlere bis hohe Distanz extrem schnell  |
+|                               |                            | ab, damit deine Hüllenwaffen greifen können.                 |
+| Bolter                        | Hüllenzerstörer (Hauptwaffe) | Einer der besten Hüllenschäden im Spiel (Brankor hat die     |
+|                               |                            | 8× Größe-3-Plätze der Neptune gezielt dafür ausgelegt).      |
+| Railguns                      | Scharfschützen-Waffe       | Enorme Reichweite (oft 10–15+ km) und durchschlagen mehrere  |
+|                               |                            | Blöcke hintereinander (zerstört Generatoren im Inneren).     |
+| Raketenwerfer (Zielsuchend)   | Langstrecken-Unterstützung | Perfekt für die 6 Front-Hardpoints der Neptune, um wendige   |
+|                               |                            | Jäger und Fregatten auf weite Distanz zu treffen.            |
+| Punktverteidigungs-Laser (PD) | Abwehr (Größe 0.5 / 1)     | Pflicht auf den 8 kleinen Plätzen, um feindliche Torpedos    |
+|                               |                            | abzuschießen, bevor sie deine Schilde knacken.               |
+
+
+
+* Mein Setup-Vorschlag für deine Neptune
+
+- Vorne (manuell gesteuert) :: Eine Mischung aus Plasma-Türmen (für die Schilde) und Boltern oder Railguns (für die Hülle), ergänzt durch zielsuchende Raketenwerfer (Seeker).
+
+- Seiten / Oben / Unten (automatisch) :: Geschütze mit Independent Targeting sowie Punktverteidigungs-Laser, damit du von Torpedos und kleinen Jägern nicht überrascht wirst.
+
+Die Geschützturmfabrik arbeitet wie eine normale Produktionsstätte: Du wählst deinen Bauplan, erhöhst die Regler für maximale Werte und besorgst dann die angezeigte Einkaufsliste aus den umliegenden Sektoren.
+
+* So baust du dir High-End-Railguns oder Plasma-Geschütze
+
+1. Blaupause & Werte einstellen:
+
+   - Fliege an eine Geschützturmfabrik (Turret Factory) nahe der Barriere und wähle Railgun oder Plasma-Geschütz.
+
+   - Klicke bei allen Bauteilen auf das Plus-Symbol (+), um die Werte zu maximieren – achte dabei besonders auf Bauteile wie Servos, Zielcomputer (Targeting Systems), Plasma-Zellen oder Elektromagnetische Spulen.
+
+   - Prüfe, ob durch das Hochregeln ein schädlicher Nebeneffekt entsteht (z. B. extrem hohe Hitzeentwicklung oder Stromverbrauch); falls ja, reduziere diesen einen Regler leicht.
+
+2. Einkaufsliste abarbeiten (Bauteile besorgen):
+
+   - Notiere dir die benötigten Waren (z. B. Stahl, Mikrochips, Energiezellen, Kristalle oder Superleiter).
+
+   - Nutze ein Handels-Subsystem (Trading System) in deinem Schiff, um auf der Galaxiekarte direkt zu sehen, welche umliegenden Fabriken oder Handelsposten diese Waren verkaufen.
+
+   - Klicke im Baumenü der Geschützturmfabrik zuerst auf "Blaupause erstellen" (Create Blueprint) – sobald du einmal eine Blaupause hast, kannst du sie später in jeder Geschützturmfabrik wiederverwenden, ohne erneut nach einem guten Zufalls-Seed suchen zu müssen.
+
+3. Geschütz & Jäger produzieren:
+
+   - Baue aus der Blaupause so viele Geschütze, wie du für deine Neptune brauchst (solange deine Ressourcen und Credits reichen).
+
+   - Profi-Tipp für deinen Träger: Wenn du ein Geschütz der Größe 1 baust, kannst du die Blaupause danach in eine Jägerfabrik (Fighter Factory) laden und dir für deine Neptune extrem starke Plasma- oder Railgun-Kampfjäger produzieren lassen.
+
+* Typische Bauteile für Railguns & Plasma
+
+- Für Railguns :: Elektromagnetische Spulen (Electromagnetic Charges), Stahl, Servos, Zielcomputer und Energiezellen.
+
+- Für Plasma-Geschütze :: Plasmazellen (Plasma Cells), Kristalle, Hochdruckröhren (High Pressure Tubes) und Energiekondensatoren.
+
+* Subsysteme
+
+| Slot(s) | Subsystem                          | Zweck & Nutzen                             |
+|---------+------------------------------------+--------------------------------------------|
+|     1-2 | 2× Jäger-Subsystem (Squad Control) | Schaltet deine Hangars frei,               |
+|         |                                    | damit du gleichzeitig R-Mining- und        |
+|         |                                    | Abwrack-Staffeln (bis zu 24 Jäger)         |
+|         |                                    | nutzen kannst.                             |
+|     3-4 | 2× Geschützkontrollsystem (TCS)    | Erhöht deine bewaffneten und zivilen       |
+|         |                                    | Geschütz-Slots massiv                      |
+|         |                                    | (bevorzuge Arbitrary TCS,                  |
+|         |                                    | da diese für alle Geschützarten zählen).   |
+|       5 | Transporter-Software               | Pflicht für Träger: Ermöglicht deinen      |
+|         |                                    | Mining- und Bergungsjägern,                |
+|         |                                    | gesammeltes Erz direkt im Flug             |
+|         |                                    | in deinen Frachtraum zu laden              |
+|       6 | Schildverstärker (Shield Booster)  | Erhöht deine Schildkapazität und           |
+|         |                                    | Laderate (wichtig für Kämpfe an der        |
+|         |                                    | Barriere).                                 |
+|       7 | Hyperraum-Antrieb                  | Erhöht deine Sprungreichweite und          |
+|         |                                    | verkürzt die Abklingzeit des Hyperraums    |
+|         |                                    | erheblich.                                 |
+|       8 | Energie/Generator-Upgrade          | Sorgt dafür, dass du trotz Dauerfeuer      |
+|         |                                    | deiner Plasma/Railgun und glz Boosten      |
+|         |                                    | keine Energieprobleme bekommst.            |
+|       9 | Objektdetektor                     | Zeigt dir beim Betreten eines Sektors      |
+|         |                                    | sofort wertvolle Wracks, reiche Asteroiden |
+|         |                                    | und versteckte Schätze an.                 |
+|      10 | Flexibler Slot                     | Je nach Bedarf: Handelssystem (Einkauf)    |
+|         |                                    | Frachtraum Upgrade (Mining), 3. Geschütz   |
+|         |                                    | (vor schweren Boss Kämpfen)                |
+
+
+* Antworten auf deine konkreten Fragen
+
+- Geschütze (TCS): Nimm am besten Arbitrary Turret Control Systems (Universelle Geschützkontrolle), da sie sowohl Kampf- als auch Mining-/Bergungstürme freischalten.
+
+- Boost / Geschwindigkeit: Ein reines Triebwerks-Upgrade brauchst du auf der Neptune kaum – wichtiger ist ein Generator-Upgrade (Energy Booster), damit deine Energie beim Boosten und gleichzeitigen Abfeuern von Energiewaffen (Plasma/Laser) nicht zusammenbricht.
+
+- Schild: Ein starker Shield Booster (idealerweise Exotisch/Rot oder Legendär/Lila) reicht aus, da die Neptune ohnehin fast 1 Million Hüllenpunkte als Puffer hat.
+
+- Handelssystem (Trading System): Musst du nicht dauerhaft eingebaut lassen – setze es einfach kurz in deinen 10. flexiblen Slot, wenn du in einem neuen Sektor nach Bauteilen für Geschützturmfabriken suchst, und tausche es danach wieder gegen ein Kampf- oder Mining-Modul aus.
+
+Ja, diese drei Subsysteme (Arbitrary TCS, Generator-Upgrade und Schildverstärker) solltest du *dauerhaft eingebaut* lassen, da sie das Grundgerüst für deine Feuerkraft, Energieversorgung und Verteidigung bilden.
+
+Im Gegensatz zu spezialisierten Modulen wie dem Handels-Subsystem oder dem Objektdetektor arbeiten diese drei passiv in jeder Situation (im Kampf, beim Mining und auf Reisen):
+
+- Geschützkontrollsysteme (TCS): Wenn du ein TCS ausbaust, werden deine montierten Geschütze sofort deaktiviert oder fallen im schlimmsten Fall sogar ab – daher bleiben diese immer fest installiert.
+
+- Generator-Upgrade (Energy Booster): Sorgt permanent dafür, dass dein Schiff beim Boosten, Schildaufladen und Abfeuern von Plasma-/Laserwaffen nicht überhitzt oder ohne Strom dasteht.
+
+- Schildverstärker (Shield Booster): Bietet dir jederzeit den nötigen Schutz gegen überraschende Piratenangriffe oder Torpedotreffer, damit deine Panzerung nicht ständig repariert werden muss.
+
+Tipp für das Einbauen: Sobald du ein Subsystem der Seltenheitsstufe Exotisch (Rot) oder Legendär (Lila) findest, kannst du es im Schiffsmenü (Taste P) dauerhaft "installieren" (Permanently Install) – dadurch schaltest du oft starke Zusatzboni frei (z. B. extra Geschütz-Slots oder höhere Schildregeneration), kannst das Modul danach aber nur noch an einem Ausrüstungsdock (Equipment Dock) gegen eine kleine Gebühr wieder entfernen.
+
+Das Hochstufen an einer Forschungsstation (Research Station) ist der zuverlässigste Weg in Avorion, um deinen gesammelten Kleinkram (Weiß, Grün, Blau, Gelb) gezielt in Rote (Exotische) und Lilafarbene (Legendäre) Top-Subsysteme zu verwandeln.
+Der Trick dabei ist, nicht wahllos 5 verschiedene Teile einzuwerfen, sondern die Typ-Vererbung des Systems auszunutzen.
+
+* So baust du gezielt Rote & Lilafarbene Subsysteme
+
+1. Forschungsstation finden:
+
+   - Suche auf der Galaxiekarte nach einem Sektor mit einem Mikroskop-Symbol (Research Station), docke an (oder fliege nah ran) und wähle "Forschen" (Research).
+
+2. Die 5-Teile-Regel nutzen (100 % Aufstiegschance):
+   
+3. Du kannst zwischen 3 und 5 Gegenstände derselben Seltenheitsstufe kombinieren.
+
+4. Lege immer 5 Gegenstände ein – bei 5 Teilen liegt die Chance auf die nächsthöhere Seltenheitsstufe bei 100 % (bei 3 Teilen nur bei 60 %, was oft wertvolle Module vernichtet).
+
+5. Gezielt den Wunsch-Typ erzwingen:
+   - Das Ergebnis der Forschung übernimmt zufällig den Typ eines der eingesetzten Gegenstände (jedes eingesetzte Teil gibt 20 % Chance auf seinen Typ).
+   
+   - Beispiel für ein rotes Geschützkontrollsystem (TCS): Lege 3× gelbes TCS (60 % Chance auf TCS) und 2× beliebige gelbe Schrott-Module (z. B. nutzlose Scanner oder Fracht-Upgrades) ein – so verbrauchst du weniger wichtige Module und bekommst mit hoher Wahrscheinlichkeit genau das gewünschte Upgrade.
+   
+   - (Hinweis: Lege niemals Waffen und Subsysteme gemischt ein, wenn du ein Subsystem willst, da sonst auch eine Waffe herauskommen kann.)
+
+6. Vom gelben über das rote zum lilafarbenen Modul:
+	
+   - Kombiniere zuerst alle weißen, grünen und blauen Module hoch bis auf Gelb (Außergewöhnlich).
+   
+   - Aus 5× Gelb erhältst du garantiert 1× Rot (Exotisch) – für deine Neptune sind rote Subsysteme bereits extrem stark und völlig ausreichend für das Mid-Game.
+   
+   - Nur wenn du wirklich einen Überschuss an roten Modulen hast, kombiniere 5× Rot zu 1× Lila (Legendär).
+
+* Wichtig für beste Werte (Tech-Level)
+
+- Die Stärke eines erforschten Subsystems (z. B. wie viele Geschütz-Slots ein rotes TCS gibt) hängt vom Tech-Level des Sektors ab, in dem die Forschungsstation steht – fliege zum Forschen also immer so nah wie möglich an die Barriere (Xanion-Gebiet) heran!
+
+Soll ich dir noch kurz erklären, wie du in einer Jägerfabrik (Fighter Factory) aus deinen besten Geschütz-Blaupausen die perfekten R-Mining-, Bergungs- und Kampfjäger-Staffeln für deine Neptune erstellst?
+
+
+* Schritt-für-Schritt-Anleitung für den Schiffswechsel
+
+** Dauerhaft installierte Subsysteme lösen (Ausrüstungsdock):
+
+   - Fliege mit deinem alten Schiff an ein Ausrüstungsdock (Equipment Dock), öffne das Schiffsmenü (P), gehe in den Tab Subsysteme und entferne deine dauerhaft installierten roten/lila Module gegen eine kleine Credit-Gebühr.
+
+   - (Hinweis: Normale Subsysteme ohne Schloss-Symbol kannst du überall ohne Station einfach per Rechtsklick oder Drag-and-Drop ausbauen.)
+
+** Waffen, Fracht & Crew sichern:
+
+   - Geschütze :: Öffne mit P den Waffen-Tab und entferne alle wertvollen Geschütze, damit sie in deinem Spieler-Inventar landen (das Inventar ist spielergebunden und wandert automatisch mit dir auf jedes neue Schiff).
+
+   - Fracht & Jäger :: Falls du noch Erz, Waren oder Jäger im alten Schiff hast, lade die Neptune zuerst als Bauplan in den Baumodus (siehe Punkt 3) oder transferiere Fracht und Jäger per Interaktionsmenü (F auf das andere Schiff drücken -> Fracht/Crew/Jäger transferieren).
+
+   - Crew :: Nimm deinen besten Kapitän und deine Spezialisten mit auf die Neptune (ebenfalls über F -> Crew transferieren oder im Crew-Tab des neuen Schiffs direkt anheuern).
+
+** So kommst du auf die Neptune (2 Möglichkeiten):
+
+*** Option A – Altes Schiff direkt umwandeln (am einfachsten):
+  
+- Öffne auf deinem aktuellen Schiff den Baumodus (B), klicke oben rechts auf Gespeicherte Designs / Workshop, wähle Brankors Neptune aus und klicke auf Anwenden (Apply Plan).
+
+ - Deine Crew, deine Fracht und alle noch eingebauten Subsysteme und Geschütze bleiben dabei direkt erhalten, solange genug Slots und Crew-Quartiere vorhanden sind.
+
+*** Option B – Neptune als zweites Schiff bauen & umsteigen:
+
+ - Bau die Neptune an einer Schiffswerft (Shipyard) (oder gründe ein neues Schiff über das Bau-Symbol), fliege mit deinem alten Schiff nah an die Neptune heran, drücke T (Schiff verlassen, du bist dann kurz in deiner Drohne), visiere die Neptune an und drücke erneut T zum Einsteigen.
+
+   - Dein altes Schiff kannst du danach einem Kapitän für automatisierte Missionen übergeben.
+
+** Wichtig beim Umstieg
+
+- Crew-Bedarf prüfen :: Da die Neptune viel größer ist als dein vorheriges Schiff, braucht sie deutlich mehr Mechaniker, Ingenieure und Kanoniere – kaufe die fehlende Crew direkt nach dem Umstieg an einem Ausrüstungsdock oder einer beliebigen Station nach, sonst nimmt dein Schiff langsam Schaden oder deine Waffen feuern nicht.
