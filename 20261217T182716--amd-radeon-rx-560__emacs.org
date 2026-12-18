@@ -1,0 +1,133 @@
+#+title:      AMD Radeon RX 560
+#+date:       [2026-12-17 Do 18:27]
+#+filetags:   :emacs:
+#+identifier: 20261217T182716
+
+Hier sind die wichtigsten kurzen Terminal-Befehle für Manjaro, um deine AMD Radeon RX 560 nach dem Einbau direkt auf Treiber, Temperaturen und Leistung zu prüfen:
+
+1. Treiber & Erkennung prüfen
+
+• GPU & Kernel-Treiber (amdgpu) anzeigen:bash
+lspci -k | grep -A 3 -E "VGA|3D"
+Verwende Code mit Vorsicht.
+(In der Ausgabe sollte bei Kernel driver in use: direkt amdgpu stehen.)
+• Mesa & OpenGL-Beschleunigung testen:bash
+glxinfo -B
+Verwende Code mit Vorsicht.
+(Falls glxinfo fehlt, installierst du es kurz mit sudo pacman -S mesa-utils.)
+• Vulkan-Unterstützung prüfen:bash
+vulkaninfo --summary
+Verwende Code mit Vorsicht.
+(Benötigt ggf. sudo pacman -S vulkan-tools.)
+
+2. Temperaturen, Lüfter & Auslastung überwachen
+
+• Aktuelle GPU-Temperatur, Lüfterdrehzahl und Stromverbrauch auslesen:bash
+sensors
+Verwende Code mit Vorsicht.
+(Zeigt den Abschnitt amdgpu-pci-... mit edge-Temperatur, Lüfter-RPM und PPT in Watt an.)
+• Live-Monitor für GPU-Last, VRAM und Takt (wie htop für die Grafikkarte):bash
+sudo pacman -S radeontop
+radeontop
+Verwende Code mit Vorsicht.
+
+3. Hardware-Videobeschleunigung (VA-API) testen
+
+• Prüfen, ob Videos (z. B. in Firefox oder mpv/Elfeed) über die RX 560 dekodiert werden:bash
+vainfo
+Verwende Code mit Vorsicht.
+(Benötigt ggf. sudo pacman -S libva-utils – zeigt dir alle unterstützten Video-Codecs wie H.264/HEVC an.)
+
+4. Kurzer Stresstest vor der PayLivery-Bestätigung
+
+• Grafikkarte kurz unter Last setzen, um Stabilität und Lüftergeräusche zu prüfen:bash
+sudo pacman -S glmark2
+glmark2
+Verwende Code mit Vorsicht.
+(Läuft ein paar Minuten durch und zeigt am Ende einen Benchmark-Score an – ideal, um vor der Empfangsbestätigung auf willhaben sicherzugehen, dass die Karte unter Last nicht überhitzt oder abstürzt.)
+
+Für deine RX 560 unter Manjaro KDE empfehle ich LACT (Linux AMDGPU Controller Tool). Es ist moderner, schlanker als CoreCtrl und läuft als Hintergrund-Daemon (lactd), sodass deine Lüfterkurve auch ohne geöffnetes Fenster aktiv bleibt.
+
+1. Installation und Dienst aktivieren
+
+lact liegt direkt in den offiziellen Manjaro-Paketquellen:
+1. Paket installieren:bash
+sudo pacman -S lact
+Verwende Code mit Vorsicht.
+2. Hintergrunddienst (lactd) starten und beim Booten aktivieren:bash
+sudo systemctl enable --now lactd
+Verwende Code mit Vorsicht.
+
+2. Eigene Lüfterkurve einrichten
+
+Öffne nach dem Einbau der Karte LACT über dein KDE-Anwendungsmenü:
+1. Wechsle in den Reiter Thermals (Temperaturen).
+2. Stelle den Lüftermodus von Automatic auf Curve (Eigene Kurve).
+3. Setze dir eine ruhige Kurve mit den Schiebereglern – für die RX 560 (Polaris) funktioniert meist folgender Bereich sehr leise:
+	• Bis 50 °C: 0 % – 20 % (lautlos im Desktop-Betrieb / Emacs)
+	• 60 °C: ca. 35 %
+	• 70 °C: ca. 55 %
+	• 80 °C: 80 % – 100 % (Sicherheitsreserve unter Volllast)
+4. Klicke unten auf Apply (Anwenden), damit der Dienst die Kurve dauerhaft übernimmt.
+
+3. Optional: Overclocking & Untervoltung im Kernel freischalten
+
+Falls du zusätzlich die Spannung (Undervolting) oder das Power-Limit der RX 560 senken möchtest, damit sie noch kühler bleibt, muss der amdgpu-Treiber im Linux-Kernel die Bearbeitungsrechte (ppfeaturemask) freigeben:
+1. In LACT selbst freischalten:
+Im Reiter OC findest du oben die Schaltfläche Enable AMD Overclocking. LACT bietet dir an, den Kernel-Parameter automatisch zu setzen – danach einmal neu starten.
+2. Falls Manjaro (GRUB) es nicht automatisch übernimmt, kannst du den Parameter manuell ergänzen:
+	• Öffne /etc/default/grub mit Root-Rechten (sudo nano /etc/default/grub).
+	• Füge bei GRUB_CMDLINE_LINUX_DEFAULT innerhalb der Anführungszeichen hinzu:text
+amdgpu.ppfeaturemask=0xffffffff
+Verwende Code mit Vorsicht.
+	• Aktualisiere GRUB und starte neu:bash
+sudo update-grub
+Verwende Code mit Vorsicht.
+3. Untervoltung testen:
+Nach dem Neustart kannst du im Reiter OC bei den letzten Taktstufen (State 6 und 7) die Spannung (mV) schrittweise um jeweils -20 mV bis -40 mV absenken und kurz mit glmark2 prüfen, ob alles stabil läuft.
+
+Sehr gerne – sobald die Karte da und eingebaut ist, machen wir das zusammen.
+Jeder Boardpartner (z. B. Sapphire Pulse, ASUS Strix, Gigabyte oder XFX) nutzt ab Werk leicht unterschiedliche Spannungs- und Taktkurven (und manche Modelle haben 14 statt 16 Compute Units), weshalb sich ein kurzer Blick auf die genauen Standardwerte deiner Karte lohnt.
+
+Was wir nach dem Einbau gemeinsam machen:
+
+1. Du liest in LACT (oder per sensors / cat /sys/class/drm/card*/device/pp_dpm_sclk) kurz das genaue Modell und die Standardwerte für Takt (MHz) und Spannung (mV) von State 6 und 7 aus.
+2. Wir legen ein leises, kühles Alltags-Profil fest, bei dem die Lüfter im Desktop-/Emacs-Betrieb stillstehen oder unhörbar drehen und die Karte unter Last deutlich weniger Strom verbraucht.
+3. Wir testen die Werte kurz mit glmark2 gegen, damit alles zu 100 % stabil läuft.
+Weißt du schon, welches genaue Modell / welcher Hersteller (z. B. Sapphire Pulse, ASUS, Gigabyte, MSI) es bei deinem willhaben-Kauf geworden ist, oder warten wir damit, bis das Paket bei dir eintrifft?
+
+Für dein Linux-Setup und LACT bringt genau dieses Modell ein paar sehr angenehme Eigenschaften mit:
+• Kompakt & sparsam: Die Single-Fan-Variante der Red Dragon kommt in der Regel komplett ohne zusätzlichen 6-Pin-Stromstecker vom Netzteil aus (zieht ihre maximal ~60–75 W direkt über den PCIe-Slot).
+• Warum LACT hier besonders sinnvoll ist: Da diese Karte einen kompakten Aluminium-Kühlkörper ohne Heatpipes und nur einen einzelnen Lüfter hat, dreht die Werks-Lüfterkurve unter Last oft etwas höher als nötig – gleichzeitig hat der Polaris-Chip bei diesem Modell meist deutlich zu hohe Standardspannungen angelegt.
+• Empfohlener Startpunkt in LACT (nach dem Einbau):
+	• Lüfterkurve (Thermals): Bis 50 °C auf 20 % (unhörbar, da der Single-Fan bei niedriger Drehzahl sehr leise läuft), bei 65 °C auf 40 % und bei 75 °C auf 65 %.
+	• Spannung (OC): Bei den höchsten beiden Taktstufen (State 6 und 7, meist ~1176 MHz Boost) kannst du die Spannung meist problemlos von ca. 1100–1150 mV auf 1020–1050 mV absenken – das hält den kleinen Kühlkörper unter Last um 8–10 °C kühler und deutlich leiser.
+
+Das lässt sich nach dem Einbau in wenigen Sekunden direkt über LACT oder im Terminal auslesen:
+
+1. Prüfung direkt in LACT
+
+1. Öffne LACT über dein KDE-Anwendungsmenü.
+2. Bleibe im ersten Reiter Information (Systeminformationen).
+3. Scrolle nach unten zum Abschnitt Hardware Information / Compute Units:
+	• Steht dort 16 (bzw. 1024 Shaders), hast du die volle RX 560.
+	• Steht dort 14 (bzw. 896 Shaders), ist es die etwas abgespeckte RX-560D-Variante (die oft noch kühler und sparsamer läuft).
+
+2. Schneller Terminal-Check (ohne GUI)
+
+Falls du die Zahl direkt nach dem ersten Booten im Terminal sehen willst:
+bash
+vulkaninfo | grep -iE "deviceName|maxComputeWorkGroupInvocations"
+Verwende Code mit Vorsicht.
+Noch genauer (inklusive exakter Compute Units und Shader-Anzahl) zeigt es dir clinfo (falls OpenCL/ROCm installiert ist) oder direkt der Kernel-Treiber über das sysfs-Dateisystem:
+bash
+grep -H "" /sys/class/drm/card*/device/uevent /sys/class/drm/card*/device/pp_dpm_sclk
+Verwende Code mit Vorsicht.
+(In uevent steht unter PCI_SUBSYS_ID die genaue Subvendor-ID deiner PowerColor-Karte, anhand derer sich das BIOS-Profil eindeutig zuordnen lässt.)
+
+3. Warum das für dein LACT-Profil praktisch ist
+
+• 16-CU-Variante: Arbeitet meist mit ~1176 MHz Boost-Takt; hier lohnt sich das Absenken der Spannung auf 1020–1050 mV besonders, um die Temperatur unter 70 °C zu halten.
+• 14-CU-Variante: Verbraucht ohnehin rund 10–15 W weniger; hier reichen oft schon 990–1020 mV bei voller Stabilität.
+Möchtest du mir nach dem Einbau kurz die Werte aus dem LACT-Reiter „Information“ und „OC“ durchgeben, damit wir die Kurve exakt auf dein Exemplar abstimmen?
+

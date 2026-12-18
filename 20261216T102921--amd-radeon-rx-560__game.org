@@ -1,0 +1,57 @@
+#+title:      AMD Radeon RX 560
+#+date:       [2026-12-16 Mi 10:29]
+#+filetags:   :game:
+#+identifier: 20261216T102921
+
+Hier ist der schnelle 10-Sekunden-Check für beide Spiele (und zusätzlich ein allgemeiner Terminal-Befehl für das System), sobald die Karte eingebaut ist:
+
+1. Minecraft (per F3-Taste)
+
+1. Starten Sie eine Welt in Minecraft.
+2. Drücken Sie auf der Tastatur F3 (auf manchen Tastaturen Fn + F3).
+3. Schauen Sie auf der rechten Bildschirmseite ziemlich weit oben unter der Zeile Display:
+	• Richtig: Dort steht AMD Radeon RX 560 Series (oder POLARIS11).
+	• Falsch: Wenn dort Mesa Intel(R) HD Graphics 4600 steht, steckt das Monitorkabel noch oben am Mainboard statt unten an der Grafikkarte.
+
+2. Avorion (über die Grafik-Einstellungen oder Log)
+
+• Im Spiel: Öffnen Sie im Hauptmenü die Einstellungen -> Grafik. Wenn die RX 560 aktiv ist, können Sie dort Voreinstellungen wie Mittel oder Hoch wählen und sehen bei den FPS (oben links aktivierbar) sofort flüssige Werte (meist 60+ FPS).
+• Im Terminal (falls Sie es ganz genau wissen wollen): Avorion schreibt beim Start direkt in seine Log-Datei, welche Grafikkarte es verwendet. Geben Sie im Terminal einfach ein:bash
+grep -i "Renderer:" ~/.avorion/clientlog*.txt | tail -n 1
+Verwende Code mit Vorsicht.
+Dort erscheint dann direkt der Name Ihrer AMD Radeon RX 560.
+
+3. System-Check & Auslastungs-Test (Manjaro Terminal)
+
+Falls Sie sehen möchten, wie die Karte unter Last arbeitet (Temperatur, Lüfter, Auslastung), installieren Sie das kleine Linux-Tool radeontop:
+bash
+sudo pacman -S radeontop
+radeontop
+Verwende Code mit Vorsicht.
+Damit sehen Sie live in Balken, wie stark die RX 560 gerade arbeitet, sobald Sie Avorion oder Minecraft starten.
+Falls Sie möchten, kann ich Ihnen auch noch zeigen, wie Sie über die Steam-Startoptionen (DRI_PRIME=1) eine Grafikkarte erzwingen, falls ein älteres Spiel doch einmal stur die Intel-Grafik ansprechen sollte.
+
+Mit dem Parameter DRI_PRIME=1 weisen Sie Linux an, für ein bestimmtes Programm zwingend die dedizierte (starke) Grafikkarte statt der integrierten Intel-Grafik zu verwenden.
+
+1. In Steam für ein bestimmtes Spiel einstellen
+
+1. Öffnen Sie Ihre Steam-Bibliothek.
+2. Machen Sie einen Rechtsklick auf das gewünschte Spiel (z. B. Avorion) und wählen Sie Eigenschaften.
+3. Bleiben Sie im Reiter Allgemein und scrollen Sie ganz nach unten zum Feld Startoptionen.
+4. Tragen Sie dort exakt folgenden Befehl ein:bash
+DRI_PRIME=1 %command%
+Verwende Code mit Vorsicht.
+5. Schließen Sie das Fenster (Steam speichert die Eingabe automatisch). Ab sofort startet das Spiel immer über die RX 560.
+(Hinweis: Falls Sie zusätzlich noch andere Startbefehle nutzen, stehen Umgebungsvariablen wie DRI_PRIME=1 immer vor dem %command% – also z. B. DRI_PRIME=1 gamemoderun %command%).
+
+2. Im Terminal (für Programme außerhalb von Steam)
+
+Falls Sie ein Programm oder ein eigenständiges Spiel (wie den Minecraft-Launcher) mal manuell über das Terminal testen möchten, setzen Sie den Befehl einfach direkt vor den Programmnamen:
+bash
+DRI_PRIME=1 minecraft-launcher
+Verwende Code mit Vorsicht.
+
+3. Der sauberste Weg (falls die Intel-Grafik gar nicht gebraucht wird)
+
+Wenn Ihr Monitor ohnehin direkt an der RX 560 angeschlossen ist, nutzt Linux diese Karte in 99 % der Fälle ohnehin automatisch als Hauptkarte. Sollte die integrierte Intel-Grafik des i7-4790 aber irgendwann doch mal stören, können Sie sie im BIOS/UEFI Ihres Mainboards auch einfach komplett deaktivieren (meist unter Peripherals -> Internal Graphics auf Disabled stellen) – dann steht dem System ausschließlich die RX 560 zur Verfügung.
+Damit sind Sie für den Einbau bestens gerüstet! Melden Sie sich gerne wieder, sobald die RX 560 eingetroffen ist – soll ich Ihnen bis dahin noch eine kurze Schritt-für-Schritt-Anleitung für den physischen Einbau aufschreiben?
