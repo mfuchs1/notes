@@ -293,3 +293,24 @@ Soll ich dir noch kurz erklären, wie du in einer Jägerfabrik (Fighter Factory)
 ** Wichtig beim Umstieg
 
 - Crew-Bedarf prüfen :: Da die Neptune viel größer ist als dein vorheriges Schiff, braucht sie deutlich mehr Mechaniker, Ingenieure und Kanoniere – kaufe die fehlende Crew direkt nach dem Umstieg an einem Ausrüstungsdock oder einer beliebigen Station nach, sonst nimmt dein Schiff langsam Schaden oder deine Waffen feuern nicht.
+
+* Die Neptun ist fertig und einsatzbereit
+
+Ich habe die "Neptun" nun in Einsatz; sie ist gewaltig, robust, ... Im aktuellen Sektor kam es bereits zu einigen, teils heftigen Kämpfen. Es kamen recht hartnäckige und sehr gut bewaffnete Piraten. Aber die "Neptun" wurde recht schnell mit ihnen fertig. Das erste Mal habe ich meine Jäger eingesetzt.
+
+Ich hab einiges durch die Umstellung gelernt:
+- ein Schiff im Inneren umbauen (Auge-Symbol, um nur einzelne Blöcke anzuzeigen; diese umwandeln)
+- Produktions-Block für Jäger
+- einen eigenen Jäger anhand eines Geschützturms bauen
+- Waffen auf automatisch setzen 
+- Waffen gut auswählen
+- Subsysteme sinnvoll einbauen
+
+Bzgl. der Jäger:
+- Aktuell baue ich eine Staffel von Plasma-Jägern
+- Für "Mining: einen der R-Mining Jäger (Xanion) als Blaupause einsetzen und anhand davon eine Staffel bauen
+- Für "Salvaging": das Gleiche (R-Salvaging, Xanion als Vorlage)
+- Nach einem zweiten Hydra-Subsystem suchen und einbauen
+- Nach dem Bauen der Jäger den Produktions-Block wieder in einen Frachtraum zurückwandeln.
+- Eventuell könnte ich in Zukunft noch eigene R-Mining / S-Salvaging Jäger bauen?
+
