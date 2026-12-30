@@ -1,0 +1,44 @@
+#+title:      Avorion: Bauplan für das Stein-Kampfschiff (MAD Science Boss)
+#+date:       [2026-12-29 Tue 11:09]
+#+filetags:   :avorion:gaming:guide:
+#+identifier: 20261229T110900
+
+* Zielsetzung
+Ein zweckmäßiges, absolut blitzsicheres Zweitschiff für den Kampf gegen das *MAD Science Mobile Energy Lab* (erscheint nach Zerstörung des 4. Forschungssatelliten), ohne die wertvolle „Neptun“ zu riskieren.
+
+* Warum Stein?
+- Die Blitzwaffen des Bosses durchdringen Schilde und normale Panzerung mühelos, werden aber von *Steinblöcken* zu 100 % geblockt.
+- Selbst eine dünne Steinschicht (0,05 Einheiten) genügt, um den gesamten Blitzschaden abzufangen.
+- Ein simples Zweitschiff („Fliegender Backstein“) ist deutlich schneller und sicherer gebaut als die Umrüstung der verwinkelten Neptun.
+
+* Schritt-für-Schritt-Bauanleitung (Der „Stein-Klotz“)
+
+** 1. Der innere Kern (Empfohlenes Material: Trinium oder Xanion)
+- *Größe:* ca. 6 bis 8 Slots reichen völlig aus.
+- *Komponenten im Kern:*
+  - Reaktor & Energiespeicher (für dauerhaftes Feuern und Boosten)
+  - Trägheitsdämpfer & Steuerdüsen (wichtig, um das hohe Steingewicht auszugleichen)
+  - Haupttriebwerke (nach hinten ausgerichtet, aber *komplett im Inneren* verbaut)
+  - Crew-Quartiere & Frachtraum (minimal halten)
+  - Schildgenerator (hilft gegen eventuelle Begleitjäger oder kinetische Treffer)
+
+** 2. Die lückenlose Steinhülle
+- Wähle im Baumenü als Material *Stein* (z. B. Eisen- oder Titan-Stein – spielt für die Blitzimmunität keine Rolle).
+- Umschließe den gesamten Kern von allen 6 Seiten (oben, unten, links, rechts, vorne, hinten) komplett mit Steinblöcken.
+- *Wichtig:*
+  - Lass *keine* Triebwerke, Generatoren oder Kanten herausschauen! In Avorion funktionieren Triebwerke und Steuerdüsen auch dann, wenn sie komplett von anderen Blöcken verdeckt sind.
+  - Halte die Steinplatten dünn (z. B. Dicke = 0,05 bis 0,1), da Stein die 4-fache Masse von normaler Hülle hat.
+
+** 3. Bewaffnung & Geschützturm-Platzierung
+- Setze auf den äußeren Steinblöcken *Geschützturm-Basen* (ebenfalls aus Stein oder gut geschützt) oder platziere die Türme direkt auf den glatten Steinflächen.
+- *Empfohlene Waffen:*
+  - *Railguns / Kanonen:* Hohe Reichweite (10–20 km) und starker Hüllenschaden.
+  - *Plasmageschütze / Tesla / Laser:* Ideal, um die Schilde des Mobile Energy Labs schnell herunterzuschießen.
+  - *Punktverteidigung (PDC):* 1–2 Türme gegen eventuelle Torpedos.
+- *Taktik im Kampf:* Abstand halten (idealerweise 10–15 km), nicht zu nah heranfliegen (Rammgefahr durch das hohe Gewicht) und den Boss aus der Distanz zerlegen.
+
+* Checkliste vor dem 4. Satelliten
+- [ ] „Neptun“ in einem sicheren Sektor geparkt.
+- [ ] Genügend Crew (Mechaniker & Schützen) auf das Steinschiff transferiert.
+- [ ] Außenhülle im Baumodus auf Lücken geprüft (kein innerer Block darf sichtbar sein).
+- [ ] Kapitän oder eigene Steuerung aktiv; Sektor während des Kampfes *nicht* verlassen (sonst despawnt der Boss).

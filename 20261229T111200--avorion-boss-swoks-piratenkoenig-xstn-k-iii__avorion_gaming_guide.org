@@ -1,0 +1,48 @@
+#+title:      Avorion: Boss-Jagd auf Piratenkönig Swoks (Artefakt XSTN-K III)
+#+date:       [2026-12-29 Tue 11:12]
+#+filetags:   :avorion:gaming:guide:
+#+identifier: 20261229T111200
+
+* Ziel & Belohnung
+Der Sieg über *Piratenkapitän/-könig Swoks* (inklusive seiner Eskorte) bringt das legendäre Xsotan-Artefakt *=XSTN-K III=*, das zum Öffnen des Wurmlochs ins Zentrum der Galaxie benötigt wird.
+- *Effekt von =XSTN-K III=:*
+  - Bewaffnete Geschützturm-Slots: *+10*
+  - Auto-Geschützturm-Slots: *+6*
+
+* Spawn-Bedingungen (Wie man ihn findet)
+Swoks spawnt nicht an einer einzelnen festen Koordinate, sondern in einem kompletten *Ring um das Galaxie-Zentrum* in der Eisen- und Titan-Region.
+
+- *Entfernung zum Zentrum (350 bis 430):*
+  - Öffne die Galaxiekarte (=M=) und fahre mit der Maus über einen Sektor: Im Info-Tooltip wird dir die *Entfernung zum Zentrum* direkt angezeigt (kein Rechnen nötig).
+  - Als grobe Orientierung: Der Bereich entspricht genau dem Übergang von der *Eisen- in die Titan-Region*.
+- *Beispiel-Koordinaten zum direkten Ansteuern (alle im optimalen Bereich ~395):*
+  - *Osten:* =(395 : 0)= oder =(390 : 50)=
+  - *Südosten:* =(280 : 280)=
+  - *Norden:* =(0 : -395)= oder =(50 : -390)=
+  - *Westen:* =(-395 : 0)=
+- *Sektor-Typ:* Springe von dort aus ausschließlich in *leere Sektoren* ("Dead Space" – Sektoren ohne Fraktionsgebiet, ohne gelbe oder grüne Punkte auf der Karte).
+- *Spawn-Chance:*
+  - Bei jedem Sprung in einen gültigen leeren Sektor beträgt die Basis-Chance *5 %*.
+  - Ein versteckter Zähler erhöht sich mit jedem leeren Sektor; spätestens beim *10. Sprung in Folge* spawnt Swoks garantiert.
+  - *Achtung (Zähler-Reset):* Der Zähler wird zurückgesetzt, wenn du einen Sektor mit "Unbekannter Energiesignatur" betrittst oder wenn "Die KI" (The AI) spawnt.
+- *Cooldown:* Nach einem Sieg über Swoks (oder Die KI) gilt für *30 Minuten* ein Cooldown, bevor du ihn erneut auslösen kannst.
+
+* Kampf-Mechanik & Taktik
+Swoks ist ein klassischer Frühe-Spielphase-Boss und für ein ausgebautes Naonit-, Trinium- oder Xanion-Schiff (wie eine 12-Slot-/Neptun/) problemlos machbar.
+- *Gegnerflotte:* Swoks selbst hat viele Trefferpunkte und starke Geschütze. Er wird von *11 Standard-Piratenschiffen* begleitet (je 2 Raider, Ravager, Marauder, Piraten sowie 3 Banditen; darunter oft Torpedoboote).
+- *Dialog & Achievement:* Beim Erscheinen öffnet sich ein Dialogfenster.
+  - *Tipp für Achievement:* Wenn du im Dialog mehrfach die ausweichende/freche Antwort wählst ("dumme Fragen stellen"), schaltest du das Steam-Achievement *"Listen here you little..."* frei.
+  - Kämpfe anschließend gegen ihn (nicht bezahlen, sonst gibt es kein Artefakt).
+- *Hyperraum-Störung:* Durch die Nähe der Feinde ist dein Hyperraumantrieb blockiert, bis die Gegner zerstört oder weit genug entfernt sind.
+- *Empfohlenes Vorgehen:*
+  1. Dialog zügig beenden (oder kurz das Achievement mitnehmen) und sofort die *Torpedoboote / Eskorte* ausschalten.
+  2. Mit starken Schilden und Point-Defense-Geschützen (Punktverteidigung) anfliegende Torpedos abfangen.
+  3. Danach konzentriert Swoks selbst zerstören.
+
+* Checkliste für die Jagd
+- [ ] Auf der Galaxiekarte (=M=) einen Bereich mit *Entfernung 350 bis 430* suchen (z. B. =(395 : 0)= oder =(280 : 280)=).
+- [ ] Route über bis zu 10 *leere Sektoren* (ohne gelbe/grüne Markierungen) in diesem Ring planen.
+- [ ] Punktverteidigung (Point Defense) auf Autofeuer gegen Torpedos prüfen.
+- [ ] Leere Sektoren anspringen, bis Swoks erscheint.
+- [ ] Im Dialog optional das Achievement *"Listen here you little..."* mitnehmen, dann Kampf starten.
+- [ ] Eskorte und Swoks besiegen und *=XSTN-K III=* einsammeln.

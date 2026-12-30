@@ -1,0 +1,44 @@
+#+title:      Weihnachten und Avorion
+#+date:       [2026-12-23 Mi 11:24]
+#+filetags:   :game:
+#+identifier: 20261223T112429
+#+OPTIONS: num:nil toc:nil id:t
+#+language: de
+#+options: smart-quotes:t
+#+DESCRIPTION: That was tricky.
+#+HUGO_CUSTOM_FRONT_MATTER: :cover '((image . "images/sunset.jpg") (alt . "Beschreibung des Bildes"))
+#+HUGO_CATEGORIES: Emacs
+#+HUGO_LOCALE: de
+#+HUGO_AUTO_SET_LASTMOD: t
+#+HUGO_BASE_DIR: /home/matthias/flying-toasters/
+#+AUTHOR: Matthias Fuchs
+
+* Avorion
+
+Ich habe mein bisheriges Schiff gegen die "Neptun" vom "Mächtigen Brankor" ausgetauscht. Was für ein Upgrade! Das hat sich auf jeden Fall gelohnt. 
+
+#+ATTR_HTML: :class border-2 :alt wunderschön :title Carrier - Neptune [10-Slot]
+[[/images/neptun.jpg]]
+
+Nachdem sich die „Neptun“ bereits als starkes Upgrade erwiesen hatte, habe ich sie in der Werft noch einmal gezielt vergrößert – erst um 10 % und dann noch einmal um 3 %. Das Ergebnis kann sich sehen lassen: ein ausgewachsener 12-Slot-Carrier mit massivem Schild und ordentlich Feuerkraft.
+
+** Kurzer Schreckmoment nach heftigen Gefechten
+
+Gestern kam es mitten nach intensiven Raumschlachten allerdings zu einem kleinen Herzstillstand-Moment: Meine Grafikkarte hat kurz aufgegeben. Als das Bild wieder da war, folgte der Schock – mein mühsam ausgebautes Schiff war plötzlich verschwunden und ich saß nur noch in einer winzigen Start-Drohne.
+
+Zum Glück ließ sich der Ursprungszustand wiederherstellen. Die "Neptun" ist wohlauf und einsatzbereit. Uff!
+
+** Die nächsten Ziele: Zwei legendäre Module im Visier
+
+Mit dem 12-Slot-Flaggschiff im Rücken geht es jetzt an die nächste Etappe Richtung Galaxie-Zentrum, um weitere Xsotan-Artefakte einzusammeln:
+
+1. Die Forschungssatelliten (MAD Science): Drei weitere Satelliten stehen noch auf meiner Liste. Für den anschließenden Bosskampf gegen das Mobile Energy Lab mit seinen extremen Blitzwaffen werde ich mir wahrscheinlich einen zweckmäßigen, komplett in Stein eingepackten „Fliegenden Bunker“ als Zweitschiff bauen, damit der "Neptun" kein Kratzer passiert.
+2. Piratenkönig Swoks: In meinen Missionen habe ich außerdem die Spur zum berüchtigten Piratenkönig in der Eisenregion aufgenommen. Ein idealer Test für die neuen Schilde – und die Chance auf das nächste legendäre Modul.
+
+Die Jagd ist eröffnet!
+
+* Weihnachten
+
+Dieses Fest ist heuer doch etwas stressiger als bisher - v.a. die kaputte Waschmaschine macht uns große Sorgen. Der Hersteller versucht alles, um aus der Garantie auszusteigen. Der Techniker hat sich ebenfalls komisch verhalten: er gab uns nichts zum Unterschreiben, wird uns aber - da es wahrscheinlich nichts aus der Garantieleistung wird - sein Kommen verrechnen.
+
+Wir werden Einspruch erheben: es gab keinen unterschriebenen Arbeitsauftrag. Das Geschäft, in dem wir die Maschine gekauft hatten, ist derzeit auf Urlaub. Ich habe ihnen ein  Email geschickt. Firma Schmiederer ist mein Kontakt.
